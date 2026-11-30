@@ -14,7 +14,7 @@ Sie können in pretix alle österreichischen USt-Sätze mittels [Steuer-Regeln](
 Die österreichischen Anforderungen, welche Daten in Rechnungen enthalten sein müssen, finden sich in [§ 11 UStG 1994](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004873&FassungVom=2024-08-29&Artikel=&Paragraf=11&Anlage=&Uebergangsrecht=).
 Bei Rechnungsbeträgen unter 400 € dürfen einige Angaben entfallen.
 
-Sie können pretix so konfigurieren, dass die generierten Rechnungen alle notwendigen Angaben enthalten. 
+Sie können pretix so konfigurieren, dass die generierten Rechnungen alle notwendigen Angaben enthalten.
 
 ### Rechnungsnummern
 
@@ -25,7 +25,7 @@ Wir empfehlen, in Österreich mit fortlaufenden Rechnungsnummern zu arbeiten.
 
 In Österreich gibt es für Geschäfte zwischen Unternehmen (B2B) oder zwischen Unternehmen und Verbraucher\*innen (B2C) derzeit keine Pflicht, elektronische Rechnungen in einem strukturierten Format auszustellen.
 Nur für Geschäfte zwischen Unternehmen und Bundesbehörden (B2G) sind E-Rechnungen in Österreich Pflicht.
-pretix unterstützt dies derzeit nicht. 
+pretix unterstützt dies derzeit nicht.
 
 Weitere Informationen finden Sie (in englischer Sprache) auf der Website der Europäischen Kommission: [eInvoicing in Austria](https://ec.europa.eu/digital-building-blocks/sites/display/DIGITAL/eInvoicing+in+Austria).
 
@@ -33,19 +33,19 @@ Weitere Informationen finden Sie (in englischer Sprache) auf der Website der Eur
 
 Sie können pretixPOS im Einklang mit österreichischen Gesetzen zu Kassensystemen ([§ 131b BAO](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003940&FassungVom=2025-01-27&Artikel=&Paragraf=131b&Anlage=&Uebergangsrecht=), [RKSV](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009390)) nutzen.
 
-In Österreich sind alle Unternehmen mit einem jährlichen Gesamtumsatz ab 15 000 € und einem Barumsatz ab 7 500 € zur Verwendung eines Kassensystems verpflichtet.
-Mit den folgenden Maßnahmen stellen Sie sicher, dass Ihr Kassensystem den Regeln entspricht: 
+In Österreich sind alle Unternehmen mit einem jährlichen Gesamtumsatz ab 15.000 € und einem Barumsatz ab 7.500 € zur Verwendung eines Kassensystems verpflichtet.
+Mit den folgenden Maßnahmen stellen Sie sicher, dass Ihr Kassensystem den Regeln entspricht:
 
 - Verwenden Sie eine Signaturerstellungseinheit, die sicherstellt, dass jede Veränderung der erfassten Daten bemerkt wird.
   pretixPOS ist kompatibel mit der Signaturerstellungseinheit A-Trust.
 
-- Registrieren Sie das Kassensystem über FinanzOnline bei den Steuerbehörden. 
+- Registrieren Sie das Kassensystem über FinanzOnline bei den Steuerbehörden.
 Melden Sie jeden Ausfall des Kassensystems oder der Signaturerstellungseinheit.
 
-- Erstellen Sie nach der Registrierung einen sogenannten "Startbeleg", am Monatsende "Monatsbelege", am Jahresende "Jahresbelege" und vor der Außerbetriebnahme des Kassensystems einen "Schlussbeleg". 
-  pretixPOS unterstützt die Erstellung dieser Belege. 
-  
-- Scannen Sie diese Belege mit der App [BMF Belegcheck](https://www.bmf.gv.at/services/apps.html#belegcheck) des Bundesministeriums für Finanzen (BMF). 
+- Erstellen Sie nach der Registrierung einen sogenannten "Startbeleg", am Monatsende "Monatsbelege", am Jahresende "Jahresbelege" und vor der Außerbetriebnahme des Kassensystems einen "Schlussbeleg".
+  pretixPOS unterstützt die Erstellung dieser Belege.
+
+- Scannen Sie diese Belege mit der App [BMF Belegcheck](https://www.bmf.gv.at/services/apps.html#belegcheck) des Bundesministeriums für Finanzen (BMF).
 
 - Stellen Sie Belege aus, die alle laut [§ 11 RKSV](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009390) und [§ 11 UStG 1994](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004873&FassungVom=2024-08-29&Artikel=&Paragraf=11&Anlage=&Uebergangsrecht=) erforderlichen Angaben enthalten.
   pretixPOS ermöglicht die Ausgabe entsprechender Belege über einen Bondrucker.
@@ -53,5 +53,5 @@ Melden Sie jeden Ausfall des Kassensystems oder der Signaturerstellungseinheit.
 
 - Exportieren Sie Daten in ein definiertes Exportformat.
   pretixPOS kann Daten im Format "Datenerfassungsprotokoll" (DEP) exportieren.
-  Erstellen Sie mindestens alle drei Monate ein Backup dieser Datei. 
-  Dies ist eine gesetzliche Pflicht. 
+  Erstellen Sie mindestens alle drei Monate ein Backup dieser Datei.
+  Dies ist eine gesetzliche Pflicht.
