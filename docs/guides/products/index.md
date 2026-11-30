@@ -77,7 +77,7 @@ You can also edit an already existing quota by clicking its name or the :btn-ico
 
 ## Applications
 
-For an explanation of more advanced use cases and how to implement them, refer to the other articles in the "Products" directory:
+For explanations of more advanced use cases and how to implement them, refer to the other articles in the "Products" directory:
 
  - [Discounts](discounts.md) explains how to set up different price levels, group discounts, early bird tickets, and discount packages.
  - [Restricted audience](restricted-audience.md) explains how to limit access to your events through voucher codes, order approvals, or memberships.

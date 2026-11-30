@@ -81,7 +81,7 @@ Sie können auch ein vorhandenes Kontingent bearbeiten, indem Sie seinen Namen o
 
 ## Anwendungsfälle
 
-Für eine Erklärung von fortgeschritteneren Anwendungsfällen und deren Umsetzung lesen Sie die anderen Artikel im Verzeichnis "Produkte":
+Für Erklärungen von fortgeschritteneren Anwendungsfällen und deren Umsetzung lesen Sie die anderen Artikel im Verzeichnis "Produkte":
 
  - [Rabatte](discounts.de.md) erklärt, wie Sie unterschiedliche Preisniveaus, Gruppentarife, Frühbuchertickets und Rabattpakete einrichten können.
  - [Eingeschränkte Teilnahmeberechtigung](restricted-audience.de.md) erklärt, wie Sie den Zugang zu Ihrer Veranstaltung mit Gutscheincodes, manueller Bestellfreigabe oder Mitgliedschaften einschränken können.
