@@ -7,11 +7,7 @@ A custom check-in rule is always specific to one check-in list.
 
 ## Prerequisites
 
-This article assumes that you have read [check-in lists](check-in-lists.md) and set up one or more basic check-in lists.
-
-The way the logical operators AND and OR work may run counter to your intuition.
-Combinations of these operators may have results that you do not expect.
-Thus, a basic understanding of predicate logic can be helpful, but it is not required for using this feature.
+This article assumes that you have read [check-in lists](check-in-lists.md) and set up at least one basic check-in list.
 
 ## General usage
 
@@ -65,7 +61,7 @@ You can duplicate it by clicking the :btn-icon:fa3-copy:: clone button.
 
 ### Organizing conditions with AND- and OR-brackets
 
-The most useful types of conditions are `All of the conditions below (AND)` and `At least one of the conditions below (OR)`.
+The most powerful types of conditions are `All of the conditions below (AND)` and `At least one of the conditions below (OR)`.
 These conditions are special because they allow you to organize conditions into a complex logic for the check-in.
 Adding one of these two conditions creates an AND-bracket or an OR-bracket to which you can add more conditions.
 
