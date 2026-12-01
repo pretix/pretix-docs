@@ -97,7 +97,7 @@ This section explains how you can use check-in lists to manage the check-in at y
 
 ### Check-in via pretixSCAN
 
-The most convenient and powerful method for checking in customers is using the [pretixSCAN](../pretixscan/index.md) app.
+The most convenient and powerful method for checking in attendees is using the [pretixSCAN](../pretixscan/index.md) app.
 Acquire a device with a scanner or camera, install pretixSCAN on it, connect it to your organizer account, and place it at the entrance to your event.
 
 You can find more information on pretixSCAN and how to use it under [pretixSCAN](../pretixscan/index.md).

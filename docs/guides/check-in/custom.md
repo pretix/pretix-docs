@@ -2,7 +2,7 @@
 
 This article explains how to set up custom check-in rules.
 You can use custom check-in rules to place restrictions on the validity of tickets based on time, number of previous entries, ticket type, gate, and other conditions.
-pretixSCAN will interpret these  rules when scanning the ticket and arrive at the correct result automatically.
+pretixSCAN will interpret these rules when scanning the ticket and arrive at the correct result automatically.
 A custom check-in rule is always specific to one check-in list.
 
 ## Prerequisites
