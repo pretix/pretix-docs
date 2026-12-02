@@ -7,9 +7,11 @@ Dieser Artikel erklärt, wie Sie die "Teams"-Einstellungen nutzen, [Teams anlege
 ## Voraussetzungen
 
 Um Teams anzulegen und die Berechtigungen zu verwalten, benötigen Sie in Ihrem Veranstalterkonto für "Teams" die Berechtigung "Lesen und ändern".
-Wenn Sie keinen Zugriff auf ein Veranstalterkonto haben, suchen Sie wahrscheinlich den Abschnitt, in dem erklärt wird, wie Sie eine Team-Einladung annehmen (LINK).
+Wenn Sie keinen Zugriff auf ein Veranstalterkonto haben, suchen Sie wahrscheinlich den Abschnitt, in dem erklärt wird, wie Sie eine [Team-Einladung annehmen](#eine-einladung-annehmen).
 
 ## Anleitung
+
+![Seite mit dem Titel "Teams", die ein Team "Administratoren" zeigt sowie Buttons zum Erstellen, Ändern und zur Anzeige von Teams.](../assets/screens/teams/teams.de.png "Teams Screenshot")
 
 Navigieren Sie zu :navpath:Ihr Veranstalter →  :fa3-users: Teams:.
 Diese Seite zeigt Ihnen sämtliche Teams Ihres Veranstalterkontos.
@@ -19,6 +21,8 @@ Sie können die Mitglieder eines Teams und die API-Tokens ansehen, indem Sie den
 Die Berechtigungen und Einstellungen für ein Team können Sie einsehen und ändern, indem Sie den Button :btn-icon:fa3-edit:: anklicken.
 
 ## Ein neues Team anlegen
+
+![Seite mit dem Titel "Neues Team erstellen", die ein Eingabefeld für den Namen, die Option für 2FA und mehrere Radiobuttons zur Berechtigungsvergabe anzeigt.](../assets/screens/teams/create-team.de.png "Neues Team erstellen Screenshot")
 
 Um ein neues Team anzulegen, navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-users: Teams: und klicken den Button :btn-icon:fa3-plus: Neues Team erstellen:. 
 
@@ -51,6 +55,8 @@ Das leitet Sie auf eine Seite mit einer Übersicht der Team-Mitglieder weiter.
 
 ## Eine Person ins Team einladen
 
+![Seite mit dem Titel "Team: Staff", die drei Mitglieder auflistet; neben zwei Mitgliedern wird ein E-Mail-Icon neben der Mail-Adresse angezeigt](../assets/screens/teams/team-invite.de.png "Team: Staff Screenshot")
+
 Navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-users: Teams: und wählen Sie das Team aus, für das Sie eine Einladung verschicken möchten.
 Sie können eine Person einladen, indem Sie die E-Mail-Adresse der Person in das Eingabefeld unterhalb der Mitgliederliste des Teams eingeben und rechts neben dem Eingabefeld den Button "Hinzufügen" klicken.
 Wenn die eingeladene Person bereits über ein pretix-Benutzerkonto verfügt und dieser die gleiche E-Mail-Adresse verwendet, wird die Person sofort dem Team hinzugefügt.
@@ -67,10 +73,14 @@ In diesem Fall erscheint rechts in der Mitglieder-Liste neben der E-Mail-Adresse
 
 ## Eine Einladung annehmen
 
+![E-Mail "Sie wurden eingeladen...", mit dem Veranstalternamen "Tutorial Ltd." und dem Team "Staff" und einem Link, um die Einladung anzunehmen.](../assets/screens/teams/account-invitation.de.png "pretix Einladung Screenshot")
+
 Wenn Sie zum Team eingeladen wurden und noch kein pretix-Benutzerkonto haben, erhalten Sie eine E-Mail wie oben auf dem Screenshot zu sehen.
 Wenn Sie den Link in der E-Mail klicken, werden Sie zu einem Dialogfenster weitergeleitet, in dem Sie ein Passwort angeben und den Button :btn:Registrieren: klicken können, um ein Konto anzulegen.
 Sie werden daraufhin zum Dashboard weitergeleitet, das folgende Nachricht anzeigt: "Willkommen zu pretix! Sie sind nun Mitglied vom Team "Mitarbeiter*innen".
 Damit haben Sie Zugriff auf das Veranstalterkonto und die Veranstaltungen, so wie die Berechtigungen im Team "Mitarbeiter*innen" es vorsehen.
+
+![Seite mit dem Titel "Team-Einladung annehmen" mit Eingabefeld für die E-Mail-Adresse und Passwort und Buttons zur Registrierung bzw. für den Login.](../assets/screens/teams/accept-invitation.de.png "pretix Einladung annehmen Screenshot")
 
 Wenn Sie zu einem Team eingeladen wurden und bereits ein pretix-Benutzerkonto haben, können Sie sich in pretix einloggen und haben Zugriff auf das Veranstalterkonto und die Veranstaltungen, so wie die Berechtigungen im Team "Mitarbeiter*innen" es vorsehen.
 
@@ -84,9 +94,9 @@ Es kann ein paar Minuten dauern, bis diese Einstellung wirksam wird.
 Wenn ein Team-Mitglied, das noch keine Zwei-Faktor-Authentifizierung verwendet, sich das nächste Mal in pretix einloggt, wird es auf die Seite "Zwei-Faktor-Authentifizierung" weitergeleitet.
 Das Mitglied kann diese Seite erst verlassen, wenn es 2FA aktiviert hat (und, falls notwendig, ein Gerät hinzugefügt hat) oder das betreffende Team verlässt.
 
-Wenn Sie mehr über die erhöhte Sicherheit erfahren möchten, welche die Zwei-Faktor-Authentifizierung mit sich bringt, und wie Sie diese für Ihr Benutzerkonto einschalten, lesen Sie unseren Artikel zur Zwei-Faktor-Authentifizierung (LINK).
+Wenn Sie mehr über die erhöhte Sicherheit erfahren möchten, welche die Zwei-Faktor-Authentifizierung mit sich bringt, und wie Sie diese für Ihr Benutzerkonto einschalten, lesen Sie unseren Artikel zur [Zwei-Faktor-Authentifizierung](https://docs.pretix.eu/de/guides/two-factor-authentication/).
 
 ## Zwei-Faktor-Authentifizierung gemäß der Anforderung einrichten
 
 Wenn pretix Sie direkt nach dem Login zur Seite "Zwei-Faktor-Authentifizierung" weiterleitet und Sie keine andere Seite in pretix öffnen können, hat die Person, welche die Teams in Ihrem Veranstalterkonto verwaltet, die Option zur Verwendung der Zwei-Faktor-Authentifizierung verpflichtend für Ihr Benutzerkonto eingeschaltet.
-Um zu erfahren, wie Sie die Zwei-Faktor-Authentifizierung richtig einrichten, lesen Sie unseren Artikel zur Zwei-Faktor-Authentifizierung (LINK).
+Um zu erfahren, wie Sie die Zwei-Faktor-Authentifizierung richtig einrichten, lesen Sie unseren Artikel zur [Zwei-Faktor-Authentifizierung](https://docs.pretix.eu/de/guides/two-factor-authentication/).
