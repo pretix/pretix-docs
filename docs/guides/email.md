@@ -5,6 +5,13 @@ You can use either the system-provided email server or your organization's own.
 pretix comes with many pre-configured email messages that you can customize to your needs.
 This article tells you how to set up your desired email server solution within pretix and how to customize email content.
 
+!!! Note
+    If your account has not been activated yet, then there is a limit on how many emails you can send out.
+    pretix will **withhold** any emails you attempt to send out after reaching the limit.
+    We recommend [activating your account](../tutorial/single-events/organizer-account.md#activation) before sending out any emails.
+    You can retry sending withheld emails after activating your account.
+    For more information, see [Managing outgoing emails](#managing-outgoing-emails).
+
 ## Prerequisites
 
 Your account needs to be activated before you can use pretix to send out emails.
@@ -12,7 +19,15 @@ See the tutorial's section on [account activation](../tutorial/single-events/org
 
 ## How to
 
-### General email settings
+The following sections explain how to:
+
+ - [choose a sending method](#choosing-a-sending-method)
+ - set up a [custom sender address](#using-the-system-email-server-with-a-custom-sender-address)
+ - [customize email content](#customizing-email-content)
+ - [send out emails manually](#manually-sending-out-emails)
+ - [manage outgoing emails](#managing-outgoing-emails)
+
+### Choosing a sending method
 
 By default, the general email settings are handled on the organizer level.
 Navigate to :navpath:Your organizer → :fa3-wrench: Settings → E-Mail:.
@@ -26,7 +41,7 @@ Click the :btn-icon:fa3-edit: Edit: button next to "Sending method" and choose o
  If you want to change the reply-to address, navigate to :navpath: Your organizer → :fa3-wrench: Settings → General:, change "Contact address" and click the :btn:Save: button.
  2. **Use system email server with a custom sender address:** system-provided email server.
  pretix will send emails from a custom email address.
- This requires adding the pretix application server to your mail server's SPF record (see [Using system email server with a custom sender address](email.md#using-system-email-server-with-a-custom-sender-address) below).
+ This requires adding the pretix application server to your mail server's SPF record (see [Using system email server with a custom sender address](email.md#using-the-system-email-server-with-a-custom-sender-address) below).
  3. **Use a custom SMTP server:** Use your organization's own SMTP server and fully customize mailing.
 
 If you want to change the general email settings for an individual event, you can unlock them for that event.
@@ -34,7 +49,7 @@ Unlocking the settings is irreversible.
 Once they are unlocked, changing email settings for your organizer does not change the settings for this particular event anymore.
 Navigate to :navpath:Your event → :fa3-wrench: Settings → E-Mail: and click the :btn-icon:fa3-unlock: Unlock: buttons as required.
 
-### Using system email server with a custom sender address
+### Using the system email server with a custom sender address
 
 If you use an email address with your own domain as the sender address and do not use a custom SMTP server, you have to add the pretix application server to your SPF record.
 This is necessary to prevent other email providers from misidentifying your emails as spam.
@@ -121,6 +136,10 @@ Depending on the payment method, this can be right after the "Placed order" emai
 The settings for emails described above are all tied to certain actions in the pretix backend.
 However, you can also send out emails at a time of your choosing.
 
+!!! Note
+    Your account needs to be activated before you can use pretix to send out emails.
+    See the tutorial's section on [account activation](../tutorial/single-events/organizer-account.md#activation) for further information.
+
 If you want to send out an email right away, navigate to :navpath:Your event → :fa3-envelope: Send out emails → Send email:.
 If your email is related to waiting lists, select :btn:Waiting list:.
 If your email is relevant for exhibitors, select :btn:Exhibitors:.
@@ -139,3 +158,45 @@ This page displays a list of all scheduled email rules.
 You can add a new one by clicking the :btn:Create a new rule: button.
 Specify your email contents, recipients, and the date and time at which the email shall be sent.
 The date and time can be absolute or relative to the event start or end.
+
+### Managing outgoing emails
+
+Navigate to :navpath:Your organizer → :fa3-paper-plane: Outgoing emails:.
+This page lists all emails sent by your organizer account over the last 14 days.
+Emails can have one of the following statuses:
+
+ - `queued`
+ - `being sent`
+ - `awaiting retry`
+ - `withheld`
+ - `failed`
+ - `aborted`
+ - `sent`
+ - `bounced`
+
+If an email exceeds the limit of an organizer account that has not been activated yet, then it gains the status `withheld`.
+If pretix identifies it as an attempt at spam, then it also gains the status `withheld`.
+
+<!--md:hosted-->
+
+If you are using pretix Hosted and the system-provided email server, then the plugin `pretix-bounces` is active.
+This plugin logs emails that are sent back from the recipient with an error message attached.
+These emails show up in the list of outgoing emails with the status `bounced`.
+
+<!--md:enterprise-->
+<!--md:community-->
+
+If you are using a self-hosted version of pretix, you can install and configure the plugin [pretix-bounces](https://marketplace.pretix.eu/products/bounces/) to achieve the same behavior as described above.
+
+You can **abort** emails that have one of these statuses: `queued`, `withheld`, or `awaiting retry`.
+In order to do so, check the boxes next to each email in the list that you want to abort.
+Then, click the :btn-icon:fa3-ban: Abort (if queued, awaiting retry or withheld) (#): button.
+A green infobox will appear at the top of the page, stating that "# emails were aborted and will not be sent".
+The UI allows you to mark emails with other statuses and abort them, but the action will have no effect on them.
+
+You can **retry** emails that have one of these statuses: `failed` or `withheld`.
+In order to do so, check the boxes next to each email in the list that you want to retry.
+Then, click the :btn-icon:fa3-rotate-right: Retry (if failed or withheld) (#): button.
+A green infobox will appear at the top of the page, stating that " A retry of # emails was scheduled".
+The UI allows you to mark emails with other statuses and retry them, but the action will have no effect on them.
+
