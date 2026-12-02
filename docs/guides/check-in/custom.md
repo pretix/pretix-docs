@@ -34,8 +34,7 @@ The process of creating a custom check-in rule may involve the following steps:
  - [date and time tolerances](#date-and-time-tolerances)
 
 The following sections will guide you through those steps in detail.
-If you have already understood the basic operation of the custom check-in rule editor, refer to the [Applications](#applications) section.
-That section covers examples for many common use cases.
+For guidance on how to implement specific check-in situations with the custom check-in rule editor, refer to the [Applications](#applications) section.
 
 ### Adding a simple condition
 
@@ -132,6 +131,13 @@ Add another condition, select `Number of previous entries`, then `=`, and then e
 With this rule in place, attendees who hold a season pass may enter.
 Attendees who hold any other ticket may only enter if they have not entered before.
 
+If you don't want to allow unlimited entries for a season pass, but a specific number, take the same steps as described above.
+Add another condition within the same bracket as the condition `Product` `is one of` `Season pass`.
+For the new condition, select `Number of previous entries` and then `<`.
+Enter the number of total entries you want to allow, for instance, `10`.
+
+This setup allows up to ten entries for each season pass, and exactly one entry for every other type of ticket.
+
 ### Date and time tolerances
 
 The condition`Current date and time` allows you to set tolerances.
@@ -168,39 +174,6 @@ If you want to make any further changes to your rule, click the :btn-icon:fa3-ed
 ## Applications
 
 This section guides you through some useful applications of custom check-in rules.
-
-### Allowing a specific number of entries per ticket
-
-This section explains how to set up a custom check-in rule to allow a certain number of entries per ticket.
-In order to do so, check the box next to "Allow multiple entries per ticket".
-
-Create an AND-bracket and add a condition within that bracket.
-Select `Product`, then `is one of`, and then select the products in question.
-Add another condition, select `Number of previous entries` and then `<`.
-Enter the number of total entries you want to allow, for instance, `10`.
-
-If your check-in list also contains products that the condition above does not include, then the page will now display an information box listing those products.
-The logic now only allows entry for one type of product.
-
-![Custom check-in rule allowing entry if 'Product' 'is one of' 'Season ticket' AND 'Number of previous entries' '<' '9'. There is a blue infobox saying: 'Your rule always filters by product or variation, but the following products or variations are not contained in any of your rule parts so people with these tickets will not get in: Standard ticket, Discount ticket. Please double-check if this was intentional.](../../assets/screens/check-in/multiple-infobox.png "Custom check-in rule for multiple entries with infobox")
-
-In order to solve this problem, you need to add conditions that include the other tickets.
-Click the :btn:OR: button in the top right.
-This creates an OR-bracket around the conditions you previously created.
-
-Click the :btn-icon:fa3-plus-circle: Add condition: button located within the OR-bracket, but **not** within the AND-bracket.
-Select `All of the conditions below (AND)` and add another condition directly below.
-Select `Product`, then `is one of`, and then select those products that the rule above does not cover.
-Add another condition immediately below.
-Select `Number of previous entries`, then `=`, and then `0`.
-
-![Custom check-in rule allowing entry if 'Product' 'is one of' 'Season ticket' AND 'Number of previous entries' '<' '9', or if 'Product' 'is one of' 'Standard ticket' or 'Discount ticket' AND 'Number of previous entries' '=' '0'.](../../assets/screens/check-in/multiple-full.png "Full custom check-in rule for multiple entries")
-
-With the setup in the screenshot, pretixSCAN will recognize the product "Season ticket" as valid as long as it has been used to enter less than ten times.
-This allows up to ten uses of the ticket.
-pretixSCAN will recognize the products "Standard ticket" and "Discount ticket" as valid if they have been used 0 times before, so only once in total.
-
-![Visualization of custom check-in rule with two paths. The first path has 'Product: Season ticket' and 'Number of previous entries < 10'. The second path has 'Product: Standard ticket, discount ticket' and 'Number of previous entries = 0'. Both paths end with green checkmarks.](../../assets/screens/check-in/multiple-visualization.png "Visualization of full custom check-in rule for multiple entries")
 
 ### Allowing unlimited entries on a single day
 
