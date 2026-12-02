@@ -2,7 +2,7 @@
 
 Sie müssen nicht alle Events selbst managen.
 pretix erlaubt Ihnen, Kolleg*innen einzuladen und dafür unterschiedliche Teams mit unterschiedlichen Berechtigungen anzulegen.
-Dieser Artikel erklärt, wie Sie die "Teams"-Einstellungen nutzen, Teams anlegen, Team-Einladungen verschicken, eine solche Einladung selbst annehmen und wie Sie die Zwei-Faktor-Authentifizierung einschalten.
+Dieser Artikel erklärt, wie Sie die "Teams"-Einstellungen nutzen, [Teams anlegen](#ein-neues-team-anlegen), [Team-Einladungen verschicken](#eine-person-ins-team-einladen), eine solche [Einladung selbst annehmen](#eine-einladung-annehmen) und wie Sie die [Zwei-Faktor-Authentifizierung einschalten](#zwei-faktor-authentifizierung-gemas-der-anforderung-einrichten).
 
 ## Voraussetzungen
 
