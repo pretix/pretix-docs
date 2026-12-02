@@ -22,7 +22,7 @@ See the tutorial's section on [account activation](../tutorial/single-events/org
 The following sections explain how to:
 
  - [choose a sending method](#choosing-a-sending-method)
- - set up a [custom sender address](#using-system-email-server-with-a-custom-sender-address)
+ - set up a [custom sender address](#using-the-system-email-server-with-a-custom-sender-address)
  - [customize email content](#customizing-email-content)
  - [send out emails manually](#manually-sending-out-emails)
  - [manage outgoing emails](#managing-outgoing-emails)
@@ -41,7 +41,7 @@ Click the :btn-icon:fa3-edit: Edit: button next to "Sending method" and choose o
  If you want to change the reply-to address, navigate to :navpath: Your organizer → :fa3-wrench: Settings → General:, change "Contact address" and click the :btn:Save: button.
  2. **Use system email server with a custom sender address:** system-provided email server.
  pretix will send emails from a custom email address.
- This requires adding the pretix application server to your mail server's SPF record (see [Using system email server with a custom sender address](email.md#using-system-email-server-with-a-custom-sender-address) below).
+ This requires adding the pretix application server to your mail server's SPF record (see [Using system email server with a custom sender address](email.md#using-the-system-email-server-with-a-custom-sender-address) below).
  3. **Use a custom SMTP server:** Use your organization's own SMTP server and fully customize mailing.
 
 If you want to change the general email settings for an individual event, you can unlock them for that event.
@@ -49,7 +49,7 @@ Unlocking the settings is irreversible.
 Once they are unlocked, changing email settings for your organizer does not change the settings for this particular event anymore.
 Navigate to :navpath:Your event → :fa3-wrench: Settings → E-Mail: and click the :btn-icon:fa3-unlock: Unlock: buttons as required.
 
-### Using system email server with a custom sender address
+### Using the system email server with a custom sender address
 
 If you use an email address with your own domain as the sender address and do not use a custom SMTP server, you have to add the pretix application server to your SPF record.
 This is necessary to prevent other email providers from misidentifying your emails as spam.
