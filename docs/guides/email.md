@@ -7,10 +7,10 @@ This article tells you how to set up your desired email server solution within p
 
 !!! Note
     If your account has not been activated yet, then there is a limit on how many emails you can send out.
-    We recommend [activating your account](../tutorial/single-events/organizer-account.md#activation) before sending out any emails.
     pretix will **withhold** any emails you attempt to send out after reaching the limit.
-    You can retry sending those withheld emails after activating your account.
-    For more information, see [Managing outgoing emails](#managing-outgoing-emails)
+    We recommend [activating your account](../tutorial/single-events/organizer-account.md#activation) before sending out any emails.
+    You can retry sending withheld emails after activating your account.
+    For more information, see [Managing outgoing emails](#managing-outgoing-emails).
 
 ## Prerequisites
 
