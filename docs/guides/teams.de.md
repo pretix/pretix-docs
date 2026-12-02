@@ -20,7 +20,7 @@ Die Berechtigungen und Einstellungen für ein Team können Sie einsehen und änd
 
 ## Ein neues Team anlegen
 
-Wenn Sie in Ihrem Veranstalterkonto zu Teams navigieren, klicken Sie den Button :btn-icon:fa3-plus: Create a new team:, um ein neues Team anzulegen.
+Um ein neues Team anzulegen, navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-users: Teams: und klicken den Button :btn-icon:fa3-plus: Neues Team erstellen:. 
 
 Sie können den Namen und die Berechtigungen für das Team frei wählen.
 Das neue Team können Sie beispielsweise "Mitarbeiter*innen" nennen, um es vom Administratoren-Team zu unterscheiden.
@@ -68,7 +68,7 @@ In diesem Fall erscheint rechts in der Mitglieder-Liste neben der E-Mail-Adresse
 ## Eine Einladung annehmen
 
 Wenn Sie zum Team eingeladen wurden und noch kein pretix-Benutzerkonto haben, erhalten Sie eine E-Mail wie oben auf dem Screenshot zu sehen.
-Wenn Sie den Link in der E-Mail anklicken, werden Sie zu pretix weitergeleitet und haben in dem Dialogfenster die Möglichkeit, ein Passwort anzugeben und den "Registrieren"-Button anzuklicken, um einen Account anzulegen.
+Wenn Sie den Link in der E-Mail klicken, werden Sie zu einem Dialogfenster weitergeleitet, in dem Sie ein Passwort angeben und den Button :btn:Registrieren: klicken können, um ein Konto anzulegen.
 Sie werden daraufhin zum Dashboard weitergeleitet, das folgende Nachricht anzeigt: "Willkommen zu pretix! Sie sind nun Mitglied vom Team "Mitarbeiter*innen".
 Damit haben Sie Zugriff auf das Veranstalterkonto und die Veranstaltungen, so wie die Berechtigungen im Team "Mitarbeiter*innen" es vorsehen.
 
@@ -82,7 +82,7 @@ Aktivieren Sie das Kontrollkästchen "Alle Mitglieder dieses Teams müssen Zwei-
 Es kann ein paar Minuten dauern, bis diese Einstellung wirksam wird.
 
 Wenn ein Team-Mitglied, das noch keine Zwei-Faktor-Authentifizierung verwendet, sich das nächste Mal in pretix einloggt, wird es auf die Seite "Zwei-Faktor-Authentifizierung" weitergeleitet.
-Es ist nicht möglich, diese Seite zu überspringen, bis die Zwei-Faktor-Authentifizierung aktiviert wurde.
+Das Mitglied kann diese Seite erst verlassen, wenn es 2FA aktiviert hat (und, falls notwendig, ein Gerät hinzugefügt hat) oder das betreffende Team verlässt.
 
 Wenn Sie mehr über die erhöhte Sicherheit erfahren möchten, welche die Zwei-Faktor-Authentifizierung mit sich bringt, und wie Sie diese für Ihr Benutzerkonto einschalten, lesen Sie unseren Artikel zur Zwei-Faktor-Authentifizierung (LINK).
 
