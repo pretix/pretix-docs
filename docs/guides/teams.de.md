@@ -28,14 +28,19 @@ Um ein neues Team anzulegen, navigieren Sie zu :navpath:Ihr Veranstalter → :fa
 
 Sie können den Namen und die Berechtigungen für das Team frei wählen.
 Das neue Team können Sie beispielsweise "Mitarbeiter*innen" nennen, um es vom Administratoren-Team zu unterscheiden.
-Sie können im Abschnitt "Veranstalter-Berechtigungen" entweder alle Berechtigungen vergeben, indem Sie die Checkbox "Alle Veranstalter-Berechtigungen" auswählen, oder beispielsweise die folgenden individuellen Veranstalter-Berechtigungen vergeben:
-"Veranstaltungen" auf "Zugang zu existieren Veranstaltungen und neue Veranstaltungen erstellen", "Wertgutscheine" auf "Lesen und ändern" und "Kunden" auf "Lesen und ändern" setzen.
+Sie können im Abschnitt "Veranstalter-Berechtigungen" dem neuen Team sämtliche Veranstalter-Berechtigungen einräumen, indem Sie die Checkbox "Alle Veranstalter-Berechtigungen" auswählen.
+Wenn Sie dem Team nur einen Teil dieser Berechtigungen einräumen möchten, wählen Sie die Checkbox nicht aus und in der folgenden Box die gewünschten Berechtigungen aus:
+Sie können beispielsweise "Veranstaltungen" auf "Zugang zu existierenden Veranstaltungen und neue Veranstaltungen erstellen", "Wertgutscheine" auf "Lesen und ändern" und "Kunden" auf "Lesen und ändern" setzen.
 
 Die Option "Alle Veranstalter-Berechtigungen" bezieht sich auf sämtliche Einstellungen im Veranstalterkonto selbst, für die auf dieser Seite keine Optionen explizit aufgeführt sind.
-Wenn die URL der Einstellungs-Seite Ihres Veranstalterkontos /control/organizer/ enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die vorher genannte Option vergeben.
+Wenn die URL der Einstellungs-Seite Ihres Veranstalterkontos '/control/organizer/' enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die vorher genannte Option vergeben.
 Dies bezieht sich nur auf die Einstellungen, die nicht explizit auf dieser Seite unter "Veranstalter-Berechtigungen" auswählbar sind.
 
-Im Abschnitt "Veranstaltungs-Berechtigungen" können Sie entweder Zugriff auf alle Veranstaltungs-Berechtigungen vergeben, indem Sie die Option "Alle Veranstaltungs-Berechtigungen" auswählen.
+Im Abschnitt "Veranstaltungs-Berechtigungen" können Sie dem Team Zugriff auf alle aktuellen und zukünftig erstellten Veranstaltungen geben.
+Alternativ können Sie den Zugriff auf bestimmte, schon bestehende Veranstaltungen einschränken, indem Sie diese entsprechend auswählen.
+Wenn Sie die Option "Alle Veranstaltungs-Berechtigungen" auswählen, erhält das Team sämtliche Berechtigungen für die Events, die es verwalten darf.
+Wählen Sie diese Option nicht, können Sie einzeln bestimmen, welche Veranstaltungs-Einstellungen das Team jeweils nur lesen oder auch ändern darf.
+
 Wenn die URL der Einstellungs-Seite Ihrer Veranstaltung /control/event/ enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die vorher genannte Option vergeben.
 Dies bezieht sich nur auf die Einstellungen, die nicht explizit auf dieser Seite unter "Veranstaltungs-Berechtigungen" auswählbar sind.
 Oder Sie wählen beispielsweise die folgenden individuellen Berechtigungen aus: "Allgemeine Einstellungen" auf "Lesen und ändern", "Produkte, Kontingente und Fragen" auf "Lesen und ändern", "Bestellungen" auf "Alle lesen" und "Gutscheine" auf "Lesen und ändern" setzen.
