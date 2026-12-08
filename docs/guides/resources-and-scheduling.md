@@ -249,6 +249,7 @@ Enter the "Until" date `2027-09-30`.
 Click the :btn:Save: button in the popup.
 
 The calendar view under "Resulting availability" will now display the available times for this resource.
+Under "Availability timetable", the page will list all weekly rules and one-off shifts that apply to the month that is selected in the calendar view.
 
 You can also define unique dates and times during which the resource is available or unavailable.
 In order to do so, add an availability and leave the box next to "Repeat every week" unchecked.
