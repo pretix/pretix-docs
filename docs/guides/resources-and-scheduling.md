@@ -494,3 +494,7 @@ If you check this box, your shop will display all dates to which this product gr
 
 Click the :btn:Save: button.
 For every product that grants access to a date that is not appearing in the calendar, repeat these steps.
+
+## Further information
+
+For information on how to interact with resource and scheduling feature through pretix's REST API, refer to our developer documentation page on [Scheduling](https://docs.pretix.eu/dev/api/resources/scheduling.html).
