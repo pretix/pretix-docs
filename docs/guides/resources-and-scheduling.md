@@ -23,7 +23,7 @@ Using resources and scheduling involves the following steps:
  9. Alternatively, using the [Quick entry](resources-and-scheduling.md#quick-entry) feature for planning dates
 
 The following sections will guide you through those steps in detail.
-In addition, this article explains how to confirm or deny a scheduling [via the pretix backend](#managing-your-own-bookings-via-the-pretix-backend) or [via email](#confirming-or-denying-a-booking-via-email).
+In addition, this article explains how to [manage bookings via the pretix backend](#managing-your-own-bookings-via-the-pretix-backend) as well as how to [confirm or deny a scheduling via email](#confirming-or-denying-a-booking-via-email).
 This information is useful for the person or team managing the resource.
 
 ### Enabling the plugin
@@ -353,7 +353,7 @@ The entry lists the required properties of the resource.
 Click the :btn-icon:fa3-edit: Select: button next to the entry.
 This opens a popup giving you detailed information on available and unavailable resources.
 
-![Date settings page, scrolled to the bottom, displaying a popup titled 'Choose resource', listing complex information on resources, their availabilities, conflicting bookings, and properties.](../assets/screens/resources-scheduling/assign-resource.png "Assigning a resource")
+![Date settings page, scrolled to the bottom, displaying a popup titled 'Choose resource', listing complex information on resources, their availabilities, conflicting bookings, and properties. In this case, the resources are guides. The page lists their names along with their properties 'Audiences', 'Knowledge', and 'Language'.](../assets/screens/resources-scheduling/assign-resource.png "Assigning a resource")
 
 Assume, for instance, your date requires a resource of the type "Guide".
 The required properties are "Children", "Egypt", and "English".
@@ -416,7 +416,7 @@ Enter the "Amounts" of products to sell through that order and a price for each 
 You may also enter an "Email address" to be associated with the order.
 Then, click the :btn:Continue: button.
 
-![Page titled 'Quick entry 4/4', displaying a popup titled 'Choose resource', listing complex information on resources, their availabilities, conflicting bookings, and properties.](../assets/screens/resources-scheduling/quick-entry4.png "Quick entry 4/4")
+![Page titled 'Quick entry 4/4', displaying a popup titled 'Choose resource', listing complex information on resources, their availabilities, conflicting bookings, and properties. In this case, the resources are guides. The page lists their names along with their properties 'Audiences', 'Knowledge', and 'Language'.](../assets/screens/resources-scheduling/quick-entry4.png "Quick entry 4/4")
 
 On the last step of the quick entry, select the resources necessary for the date.
 The required properties are listed next to the property.
@@ -438,7 +438,7 @@ If you did not create an order, then you will land on the scheduling dashboard.
 !!! Note
     Your resource managers are not required to have a pretix user account.
     They can also confirm or deny bookings via email.
-    For more information, see the [next section](#confirming-or-denying-a-booking-via-email).
+    For more information, see the section on [confirming or denying a booking via email](#confirming-or-denying-a-booking-via-email).
 
 If a resource manager has a pretix user account, then they can manage their upcoming bookings from the pretix backend.
 In order to do so, log into your pretix account and navigate to :rootnavpath::fa3-briefcase: Resources → Resources:.
@@ -457,7 +457,7 @@ If you want to cancel it, click the red :btn-icon:fa3-times:: button instead.
 
 !!! Note
     If your resource managers have a pretix user account, then they can manage their own bookings more comfortably via the pretix backend.
-    For more information, see the [previous section](#managing-your-own-bookings-via-the-pretix-backend).
+    For more information, see the section on [managing yor own bookings via the pretix backend](#managing-your-own-bookings-via-the-pretix-backend).
 
 Whenever a user assigns a resource to a date in pretix, the server sends an email to that resource's managers.
 This email also includes a calendar invitation.
