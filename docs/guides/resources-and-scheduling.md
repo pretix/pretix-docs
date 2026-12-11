@@ -359,7 +359,7 @@ Assume, for instance, your date requires a resource of the type "Guide".
 The required properties are "Children", "Egypt", and "English".
 Click the :btn-icon:fa3-edit: Select: button.
 
-A drop-down menu opens, listing available resources at the top, unavailable resource below that, and missing properties at the bottom.
+A drop-down menu opens, listing available resources at the top, unavailable resources below that, and missing properties at the bottom.
 The menu helps you select an appropriate resource by displaying tags next to each entry:
 `conflicting booking`, `availability unknown`, `unavailable`, or `does not match requirements`.
 The menu also displays timelines encoding availabilities and issues.
@@ -422,7 +422,7 @@ On the last step of the quick entry, select the resources necessary for the date
 The required properties are listed next to the property.
 Click the :btn-icon:fa3-edit: Select: button.
 
-A drop-down menu opens, listing available resources at the top, unavailable resource below that, and missing properties at the bottom.
+A drop-down menu opens, listing available resources at the top, unavailable resources below that, and missing properties at the bottom.
 The menu helps you select an appropriate resource by displaying tags next to each entry:
 `conflicting booking`, `availability unknown`, `unavailable`, or `does not match requirements`.
 The menu also displays timelines encoding availabilities and issues.
