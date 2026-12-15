@@ -258,6 +258,6 @@ Wählen Sie `Aktueller Zeitpunkt`, dann `ist nach`, dann `Veranstaltungsbeginn` 
 Fügen Sie in dem UND-Block eine weitere Bedingung ein.
 Wählen Sie `Anzahl bisheriger Eintritte seit`, dann `Veranstaltungsbeginn`, dann `=` und geben Sie als Toleranz `0` ein.
 
-![Eine eigene Check-in-Regel, die den Zutritt erlaubt, wenn 'Aktueller Zeitpunkt' 'ist vor' 'Veranstaltungsbeginn' ODER 'Aktueller Zeitpunkt' 'ist nach' 'Veranstaltungsbeginn' UND 'Anzahl bisheriger Eintritte seit' 'Veranstaltungsbeginn' '=' '0'.](../../assets/screens/check-in/before.png "Eigene Check-in-Regel für unbegrenzt viele Zutritte vor Veranstaltungsbeginn")
+![Eine eigene Check-in-Regel, die den Zutritt erlaubt, wenn 'Aktueller Zeitpunkt' 'ist vor' 'Veranstaltungsbeginn' ODER 'Aktueller Zeitpunkt' 'ist nach' 'Veranstaltungsbeginn' UND 'Anzahl bisheriger Eintritte seit' 'Veranstaltungsbeginn' '=' '0'.](../../assets/screens/check-in/before.de.png "Eigene Check-in-Regel für unbegrenzt viele Zutritte vor Veranstaltungsbeginn")
 
 Mit dieser Regel ist der Zutritt zur Veranstaltung vor Beginn beliebig oft möglich, nach Beginn aber nur noch einmal.
