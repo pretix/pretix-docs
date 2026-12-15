@@ -100,10 +100,10 @@ Dieser Abschnitt erläutert, wie Sie bei Ihrer Veranstaltung den Check-in mit Ch
 
 ### Check-in mit pretixSCAN
 
-Das bequemste und leistungsstärkste Verfahren für den Check-in von Teilnehmenden ist die App [pretixSCAN](../pretixscan/index.md).
+Das bequemste und leistungsstärkste Verfahren für den Check-in von Teilnehmenden ist die App [pretixSCAN](../pretixscan/index.de.md).
 Besorgen Sie ein Gerät mit Scanmodul oder Kamera, installieren Sie darauf pretixSCAN, verbinden Sie die App mit Ihrem Veranstalterkonto und stellen Sie das Gerät am Eingang zur Veranstaltung bereit.
 
-Weitere Informationen über pretixSCAN und die Arbeit damit finden Sie im Artikel über [pretixSCAN](../pretixscan/index.md).
+Weitere Informationen über pretixSCAN und die Arbeit damit finden Sie im Artikel über [pretixSCAN](../pretixscan/index.de.md).
 
 ### Manueller Check-in über das Backend
 

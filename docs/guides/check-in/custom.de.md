@@ -10,7 +10,7 @@ Eine eigene Check-in-Regel gilt immer für eine bestimmte Check-in-Liste.
 
 ## Voraussetzungen
 
-Dieser Artikel geht davon aus, dass Sie den Artikel über [Check-in-Listen](check-in-lists.md) gelesen und mindestens eine einfache Check-in-Liste eingerichtet haben.
+Dieser Artikel geht davon aus, dass Sie den Artikel über [Check-in-Listen](check-in-lists.de.md) gelesen und mindestens eine einfache Check-in-Liste eingerichtet haben.
 
 ## Allgemeine Verwendung
 
@@ -46,7 +46,7 @@ Ein Dropdown-Menü mit verschiedenen Arten von Bedingungen wird angezeigt.
 
 Alle Bedingungen **außer** `Alle der folgenden Bedingungen (UND)` und `Mindestens eine der folgenden Bedingungen (ODER)` sind einfache Bedingungen.
 Je nachdem, was für Ihren Anwendungsfall erforderlich ist, benötigen Sie für Ihre eigene Check-in-Regel unter Umständen nur eine dieser einfachen Bedingungen.
-Wenn Sie mehr als eine Bedingung definieren müssen, müssen Sie diese Bedingungen mittels [UND- und ODER-Bedingungen](custom.md#bedingungen-mit-und--und-oder-blocken-organisieren) organisieren.
+Wenn Sie mehr als eine Bedingung definieren müssen, müssen Sie diese Bedingungen mittels [UND- und ODER-Bedingungen](custom.de.md#bedingungen-mit-und--und-oder-blocken-organisieren) organisieren.
 
 Wählen Sie aus dem Dropdown-Menü eine Bedingung, beispielsweise `Aktueller Tag der Woche (1 = Montag, 7 = Sonntag)`.
 Auf der Seite wird nun ein weiteres Dropdown-Menü eingeblendet, das die mathematischen Symbole für "gleich", "größer als", "kleiner gleich" usw. enthält.
@@ -167,7 +167,7 @@ Ein ODER-Block wird als Verzweigung dargestellt.
 UND-Blöcke sind auf demselben Pfad hintereinander angeordnet.
 Alle Pfade enden bei einem grünen :fa3-check-circle: Häkchen, das für eine erfolgreiche Überprüfung steht.
 
-![Die Seite 'Check-in-Liste' zeigt auf dem Reiter 'Visualisieren' eine grafische Darstellung der eigenen Regel. Der Pfad beginnt links und verzweigt sich in zwei Pfade. Beide Pfade enthalten jeweils zwei Felder und enden bei einem grünen Häkchen. In den Feldern im oberen Pfad steht 'Produkt Saisonticket' und 'Anzahl bisheriger Eintritte < 10'. In den Feldern im unteren Pfad steht 'Produkt Standard-Ticket, Ermäßigtes Ticket' und 'Anzahl bisheriger Eintritte = 0'.](../../assets/screens/check-in/visualize.png "Visualisierung einer eigenen Check-in-Regel")
+![Die Seite 'Check-in-Liste' zeigt auf dem Reiter 'Visualisieren' eine grafische Darstellung der eigenen Regel. Der Pfad beginnt links und verzweigt sich in zwei Pfade. Beide Pfade enthalten jeweils zwei Felder und enden bei einem grünen Häkchen. In den Feldern im oberen Pfad steht 'Produkt Saisonticket' und 'Anzahl bisheriger Eintritte < 10'. In den Feldern im unteren Pfad steht 'Produkt Standard-Ticket, Ermäßigtes Ticket' und 'Anzahl bisheriger Eintritte = 0'.](../../assets/screens/check-in/multiple-visualization.de.png "Visualisierung einer eigenen Check-in-Regel")
 
 Wenn Sie eine bildschirmfüllende Darstellung der Visualisierung wünschen, zeigen Sie mit der Maus auf das Flowchart und klicken Sie oben rechts den Button :fa3-window-maximize: "Maximieren".
 
