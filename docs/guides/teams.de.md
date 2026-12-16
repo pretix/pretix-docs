@@ -36,7 +36,7 @@ Sie können beispielsweise "Veranstaltungen" auf "Zugang zu existierenden Verans
 
 Die Option "Alle Veranstalter-Berechtigungen" bezieht sich auf sämtliche Einstellungen im Veranstalterkonto selbst, für die auf dieser Seite keine Optionen explizit aufgeführt sind.
 Wenn die URL der Einstellungs-Seite Ihres Veranstalterkontos '/control/organizer/' enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die vorher genannte Option vergeben.
-Dies bezieht sich nur auf die Einstellungen, die nicht explizit auf dieser Seite unter "Veranstalter-Berechtigungen" auswählbar sind.
+Auch dies gilt wiederum nur für Einstellungen, die nicht durch eine der Checkboxen unter "Veranstalter-Berechtigungen" auswählbar sind.
 
 Im Abschnitt "Veranstaltungs-Berechtigungen" können Sie dem Team Zugriff auf alle aktuellen und zukünftig erstellten Veranstaltungen geben.
 Alternativ können Sie den Zugriff auf bestimmte, schon bestehende Veranstaltungen einschränken, indem Sie diese entsprechend auswählen.
