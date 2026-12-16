@@ -17,7 +17,8 @@ Wenn Sie keinen Zugriff auf ein Veranstalterkonto haben, suchen Sie wahrscheinli
 Navigieren Sie zu :navpath:Ihr Veranstalter →  :fa3-users: Teams:.
 Diese Seite zeigt Ihnen sämtliche Teams Ihres Veranstalterkontos.
 Wenn Sie an dieser Stelle in Ihrem Veranstalterkonto noch keine Änderungen vorgenommen haben, wird hier nur ein Team mit dem Namen "Administratoren" gelistet.
-Dieses Team hat sämtliche Berechtigungen und enthält nur Ihr Benutzer*innenkonto.
+Dieses Team hat sämtliche Berechtigungen und enthält Ihr Benutzer*innenkonto.
+
 Sie können die Mitglieder eines Teams und die API-Tokens ansehen, indem Sie den Button :btn-icon:fa3-list:: rechts neben dem Teamnamen klicken.
 Die Berechtigungen und Einstellungen für ein Team können Sie einsehen und ändern, indem Sie den Button :btn-icon:fa3-edit:: anklicken.
 
