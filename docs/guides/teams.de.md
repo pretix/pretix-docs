@@ -66,7 +66,7 @@ Das leitet Sie auf eine Seite mit einer Übersicht der Team-Mitglieder weiter.
 
 Navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-users: Teams: und wählen Sie das Team aus, für das Sie eine Einladung verschicken möchten.
 Sie können eine Person einladen, indem Sie die E-Mail-Adresse der Person in das Eingabefeld unterhalb der Mitgliederliste des Teams eingeben und rechts neben dem Eingabefeld den Button "Hinzufügen" klicken.
-Wenn die eingeladene Person bereits über ein pretix-Benutzerkonto verfügt und dieser die gleiche E-Mail-Adresse verwendet, wird die Person sofort dem Team hinzugefügt.
+Wenn die eingeladene Person bereits über ein pretix-Benutzerkonto unter dieser E-Mail-Adresse verfügt, wird die Person sofort dem Team hinzugefügt.
 In diesem Fall wird die Person nicht vom System benachrichtigt, weshalb Sie die Person darüber informieren sollten.
 Die Person wird entweder mit einem grauen oder grünen Schildsymbol :fa3-shield: rechts neben der E-Mail-Adresse aufgelistet, abhängig davon, ob diese die Zwei-Faktor-Authentifizierung aktiviert hat oder nicht.
 
