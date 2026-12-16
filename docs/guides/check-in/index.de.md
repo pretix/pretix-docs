@@ -3,7 +3,7 @@ title: Check-in
 ---
 # Check-in
 
-Die Artikel zu diesem Thema erklären, wie Sie den Check-in bei Ihrer Veranstaltung mit den Werkzeugen von pretix passend zu Ihren Anforderungen konfigurieren.
+Die Artikel in diesem Verzeichnis erklären, wie Sie den Check-in bei Ihrer Veranstaltung mit den Werkzeugen von pretix passend zu Ihren Anforderungen konfigurieren.
 
 Mit **Check-in-Listen** erfassen Sie, wer an der Veranstaltung teilnimmt.
 Sie benötigen bei Ihrer Veranstaltung für jeden Eingang mit eigener Funktion eine separate Check-in-Liste.

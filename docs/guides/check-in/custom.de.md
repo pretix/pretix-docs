@@ -17,17 +17,17 @@ Dieser Artikel geht davon aus, dass Sie den Artikel über [Check-in-Listen](chec
 Wenn Sie für eine Check-in-Liste eigene Regeln definieren möchten, navigieren Sie zu :navpath:Ihre Veranstaltung → :fa3-check-square-o: Check-in:.
 Klicken Sie neben der Check-in-Liste, die Sie bearbeiten möchten, den Button :btn-icon:fa3-wrench::.
 
-Standardmäßig betrachtet die App pretixSCAN jedes Ticket auf der Check-in-Liste als gültig, sofern das Ticket bezahlt wurde und noch nicht gescannt wurde.
+Standardmäßig erkennt die App pretixSCAN jedes Ticket auf der Check-in-Liste als gültig, sofern das Ticket bezahlt wurde und noch nicht gescannt wurde.
 Die App erkennt ein Ticket auch dann als gültig, wenn es am Einlass und später am Ausgang gescannt wurde, sodass der Zutrittsstatus `abwesend` ist.
 Das genaue Verhalten hängt von Ihren Einstellungen auf den Reitern :btn:Allgemein: und :btn:Erweitert: auf dieser Seite ab.
 
 ![Die Seite 'Check-in-Liste' zeigt auf dem Reiter 'Erweitert' ein Infofeld und einen Warnhinweis an. Es gibt Kontrollkästchen für optionale Einstellungen und ein leeres Feld namens 'Automatisch alle auschecken um'.](../../assets/screens/check-in/advanced.de.png "Erweiterte Optionen für die Standard-Check-in-Liste")
 
 Wenn Sie zusätzliche Bedingungen definieren möchten, damit pretixSCAN ein Ticket als gültig erkennt, richten Sie eine eigene Check-in-Regel ein.
-Dazu wechseln Sie zum Reiter :btn:Erweitert: und blättern nach unten bis zur Überschrift "Eigene Check-In-Regeln".
+Dazu wechseln Sie zum Reiter :btn:Erweitert: und scrollen nach unten zur Überschrift "Eigene Check-In-Regeln".
 Auf dem Reiter :btn-icon:fa3-edit: Bearbeiten: können Sie Bedingungen einfügen und ändern.
 
-Die folgenden Schritte können zum Erstellen einer eigenen Check-in-Regel notwendig sein:
+Das Erstellen eigener Check-in-Regeln kann die folgenden Schritte umfassen:
 
  - [einfache Bedingungen](#eine-einfache-bedingung-definieren) definieren
  - [UND- und ODER-Blöcke](#bedingungen-mit-und--und-oder-blocken-organisieren) definieren
@@ -42,30 +42,30 @@ Anleitungen, wie Sie bestimmte Check-in-Situationen im Editor für eigene Check-
 ### Eine einfache Bedingung definieren
 
 Klicken Sie den Button :btn-icon:fa3-plus-circle: Bedingung hinzufügen:.
-Ein Dropdown-Menü mit verschiedenen Arten von Bedingungen wird angezeigt.
+Dies öffnet ein Dropdown-Menü mit verschiedenen Arten von Bedingungen.
 
 Alle Bedingungen **außer** `Alle der folgenden Bedingungen (UND)` und `Mindestens eine der folgenden Bedingungen (ODER)` sind einfache Bedingungen.
-Je nachdem, was für Ihren Anwendungsfall erforderlich ist, benötigen Sie für Ihre eigene Check-in-Regel unter Umständen nur eine dieser einfachen Bedingungen.
+Je nach Anwendungsfall benötigen Sie für Ihre eigene Check-in-Regel womöglich nur eine dieser einfachen Bedingungen.
 Wenn Sie mehr als eine Bedingung definieren müssen, müssen Sie diese Bedingungen mittels [UND- und ODER-Bedingungen](custom.de.md#bedingungen-mit-und--und-oder-blocken-organisieren) organisieren.
 
 Wählen Sie aus dem Dropdown-Menü eine Bedingung, beispielsweise `Aktueller Tag der Woche (1 = Montag, 7 = Sonntag)`.
-Auf der Seite wird nun ein weiteres Dropdown-Menü eingeblendet, das die mathematischen Symbole für "gleich", "größer als", "kleiner gleich" usw. enthält.
+Nun erscheint ein weiteres Dropdown-Menü, das die mathematischen Symbole für "gleich", "größer als", "kleiner gleich" usw. enthält.
 Wählen Sie ein Symbol aus, zum Beispiel `<` (kleiner als).
-Jetzt wird ein weiteres Feld angezeigt, in das Sie eine Zahl eingeben können.
+Jetzt erscheint ein weiteres Feld, in das Sie eine Zahl eingeben können.
 Geben Sie eine Zahl ein, zum Beispiel `6`.
 Klicken Sie den Button :btn:Speichern:.
 
 Mit der in diesem Beispiel erstellten Bedingung erkennt pretixSCAN ein Ticket nur als gültig, wenn der aktuelle Wochentag kleiner als 6 ist, in anderen Worten: von Montag bis Freitag.
-An Samstagen und Sonntagen weist pretixSCAN gescannte Tickets zurück.
+pretixSCAN wird Tickets ablehnen, die Samstags oder Sonntags gescannt werden.
 
 Sie löschen eine einfache Bedingung, indem Sie den Button :btn-icon:fa3-trash:: klicken.
 Sie duplizieren eine Bedingung, indem Sie den Button :btn-icon:fa3-copy:: klicken.
 
 ### Bedingungen mit UND- und ODER-Blöcken organisieren
 
-Die meisten Möglichkeiten bieten die Bedingungen `Alle der folgenden Bedingungen (UND)` und `Mindestens eine der folgenden Bedingungen (ODER)`.
-Das Besondere daran ist, dass Sie damit einzelne Bedingungen zu einer komplexen Logikkette für den Check-in zusammenfügen können.
-Indem Sie eine dieser beiden Bedingungen einfügen, erstellen Sie einen UND- oder einen ODER-Block, in den Sie weitere Bedingungen einfügen können.
+Die nützlichsten Bedingungen sind `Alle der folgenden Bedingungen (UND)` und `Mindestens eine der folgenden Bedingungen (ODER)`.
+Das Besondere an ihnen ist, dass Sie damit einzelne Bedingungen zu einer komplexen Logik für den Check-in zusammenfügen können.
+Indem Sie eine dieser beiden Bedingungen einfügen, erstellen Sie einen UND- oder einen ODER-Block, in den Sie dann weitere Bedingungen einfügen können.
 
 Wenn Sie `Alle der folgenden Bedingungen (UND)` aus dem Dropdown-Menü wählen und Bedingungen in den neuen UND-Block eintragen, müssen alle diese Bedingungen erfüllt sein, damit pretixSCAN ein Ticket als gültig erkennt.
 
@@ -73,22 +73,22 @@ Wenn Sie `Mindestens eine der folgenden Bedingungen (ODER)` aus dem Dropdown-Men
 Auch wenn mehrere oder sogar alle Bedingungen im ODER-Block erfüllt sind, erkennt pretixSCAN ein Ticket als gültig.
 
 !!! Note
-    Die Funktionsweise des ODER-Blocks mag auf den ersten Blick nicht unbedingt logisch erscheinen.
+    Die Funktionsweise des ODER-Blocks passt womöglich nicht zu Ihrer Intuition.
     Die Bedingung `Mindestens eine der folgenden Bedingungen (ODER)` ist ein [inklusives Oder](https://de.wikipedia.org/wiki/Disjunktion).
-    Das ist etwas anderes als das [exklusive Oder](https://de.wikipedia.org/wiki/Kontravalenz), das auch als XOR ("entweder das eine oder das andere") bezeichnet wird.
+    Das ist etwas anderes als das [exklusive Oder](https://de.wikipedia.org/wiki/Kontravalenz), auch bekannt als XOR ("entweder das eine oder das andere").
     Für eigene Check-in-Regeln steht das "exklusive Oder" nicht als Bedingung zur Verfügung, weil es nur sehr begrenzten Nutzen hätte.
 
 Sie können eine vorhandene Bedingung in einen UND- oder ODER-Block einfügen, indem Sie neben der Bedingung :btn:OR: oder :btn:AND: klicken.
-Wenn Sie mit dem Mauszeiger auf die verschachtelten Blöcke zeigen, werden UND-Klammern rot, ODER-Klammern grün und die übrigen Bedingungen violett angezeigt.
+Wenn Sie mit dem Mauszeiger auf die verschachtelten Blöcke zeigen, hebt die Webseite sie farbig hervor: UND-Klammern in rot, ODER-Klammern in grün und die übrigen Bedingungen in lila.
 
 Sie können einen UND- oder ODER-Block entfernen, **ohne** gleichzeitig die darin enthaltenen Bedingungen zu entfernen, indem Sie daneben den Button :btn-icon:fa3-cut:: "Ausschneiden" klicken.
-Sie löschen einen Block **zusammen mit den darin enthaltenen Regeln**, indem Sie den Button :btn-icon:fa3-trash:: "Löschen" klicken.
+Sie löschen einen Block **und gleichzeitig die darin enthaltenen Regeln**, indem Sie den Button :btn-icon:fa3-trash:: "Löschen" klicken.
 Sie duplizieren einen Block zusammen mit den darin enthaltenen Regeln, indem Sie den Button :btn-icon:fa3-copy:: "Duplizieren" klicken.
 
 ### Bedingungen für bestimmte Produkte oder Produktvarianten festlegen
 
-Wenn Sie eine eigene Check-in-Regel mit der Bedingung `Produkt` oder `Varianten` einrichten, müssten Sie in dieser Regel alle Produkte bzw. Produktvarianten erfassen, die auf der Check-in-Liste vertreten sind.
-Ihre Check-in-Liste muss entweder Bedingungen enthalten, die **alle** Produkte und Produktvarianten abdecken, oder die Bedingungen `Produkt` und `Varianten` **gar nicht** verwenden.
+Wenn Sie eine eigene Check-in-Regel mit der Bedingung `Produkt` oder `Variante` einrichten, müssten Sie in dieser Regel alle Produkte bzw. Produktvarianten erfassen, die auf der Check-in-Liste vertreten sind.
+Ihre Check-in-Liste muss entweder Bedingungen enthalten, die **alle** Produkte und Produktvarianten abdecken, oder die Bedingungen `Produkt` und `Variante` **gar nicht** verwenden.
 
 Ein Beispiel: Sie haben eine Check-in-Liste namens "Default", die die Produkte "Standard-Ticket" und "Ermäßigtes Ticket" enthält.
 Sie richten eine eigene Check-in-Regel ein mit der Bedingung `Produkt` `ist eines von` `Standard-Ticket`.
@@ -101,9 +101,9 @@ Auf der Seite wird nun das folgende Infofeld angezeigt:
 > Bitte überprüfen Sie, ob dies beabsichtigt war.
 
 Wenn für alle Produkte dieselben Bedingungen gelten sollen, fügen Sie der bereits definierten Bedingung alle verbleibenden Produkte hinzu.
-Klicken Sie das Feld, in dem bereits ein Produkt aufgeführt ist, und wählen Sie aus dem Dropdown-Menü alle Produkte, die Teil dieser Check-in-Liste sind.
+Klicken Sie in das Feld, in dem bereits ein Produkt aufgeführt ist, und wählen Sie aus dem Dropdown-Menü alle Produkte, die Teil dieser Check-in-Liste sind.
 
-Wenn für die übrigen Produkte andere Bedingungen gelten sollen, setzen Sie einen ODER-Block auf die oberste Ebene.
+Wenn für die übrigen Produkte andere Bedingungen gelten sollen, setzen Sie einen ODER-Block auf die höchste Ebene.
 Fügen Sie in diesem ODER-Block einen UND-Block ein.
 Definieren Sie in diesem UND-Block die folgende Bedingung: `Produkt` `ist eines von` und wählen Sie dann alle verbleibenden Produkte auf der Check-in-Liste.
 Fügen Sie am Block-Ende eine einfache Bedingung Ihrer Wahl ein.
@@ -134,7 +134,7 @@ Fügen Sie eine weitere Bedingung ein und wählen Sie `Anzahl bisheriger Eintrit
 Mit dieser Regel werden Teilnehmende mit Saisonticket eingelassen.
 Teilnehmende mit einer anderen Art Ticket erhalten nur Zutritt, wenn sie zuvor noch nicht eingelassen wurden.
 
-Wenn Sie die Zahl der möglichen Zutritte für ein Saisonticket auf eine bestimmte Zahl beschränken möchten, gehen Sie so vor, wie oben beschrieben.
+Wenn Sie die Zahl der möglichen Zutritte für ein Saisonticket auf eine bestimmte Zahl begrenzen möchten, gehen Sie so vor, wie oben beschrieben.
 Fügen Sie dann in dem Block mit der Bedingung `Produkt` `ist eines von` `Saisonticket` eine weitere Bedingung ein.
 Wählen Sie für die neue Bedingung `Anzahl bisheriger Eintritte` und dann `<`.
 Geben Sie die Höchstzahl der erlaubten Zutritte ein, zum Beispiel `10`.
@@ -159,7 +159,7 @@ Wenn Sie als Toleranz `0` eingeben, erkennt pretixSCAN ein Ticket nur in exakt d
 ### Regeln visualisieren
 
 Eine grafische Darstellung der Regeln kann helfen, die logischen Schritte einer Regel besser zu verstehen.
-Damit können Sie die möglichen Bedingungspfade, die ein Ticket durchlaufen kann, leichter nachvollziehen.
+Damit können Sie die möglichen Abfolgen von Bedingungen, die ein Ticketscan durchlaufen kann, leichter nachvollziehen.
 
 Nachdem Sie Ihre Check-in-Regel eingerichtet haben, wechseln Sie zum Reiter :btn-icon:fa3-eye: Visualisieren:.
 Auf diesem Reiter wird Ihre eigene Check-in-Regel als Flowchart dargestellt.
@@ -172,7 +172,7 @@ Alle Pfade enden bei einem grünen :fa3-check-circle: Häkchen, das für eine er
 Wenn Sie eine bildschirmfüllende Darstellung der Visualisierung wünschen, zeigen Sie mit der Maus auf das Flowchart und klicken Sie oben rechts den Button :fa3-window-maximize: "Maximieren".
 
 Sie können keine Änderungen an der Visualisierung vornehmen.
-Wenn Sie Ihre Regel noch einmal ändern möchten, klicken Sie den Button :btn-icon:fa3-edit: Bearbeiten:.
+Wenn Sie Ihre Regel noch einmal ändern möchten, öffnen Sie den Reiter :btn-icon:fa3-edit: Bearbeiten:.
 
 ## Anwendungsfälle
 
@@ -180,7 +180,7 @@ Dieser Abschnitt erläutert den Einsatz eigener Check-in-Regeln in der Praxis.
 
 ### Unbegrenzt viele Zutritte an einem einzelnen Tag zulassen
 
-Dieser Abschnitt erläutert, wie Sie eine eigene Check-in-Regel einrichten, die pro Ticket eine bestimmte Anzahl Zutritte zulässt.
+Dieser Abschnitt erläutert, wie Sie eine eigene Check-in-Regel einrichten, die unbegrenzt viele Eintritte an einem einzigen Tag erlaubt.
 Dazu markieren Sie das Kontrollkästchen "Mehrere Eintritte pro Ticket erlauben".
 
 Erstellen Sie einen UND-Block und fügen Sie darin eine Bedingung ein.
@@ -194,9 +194,9 @@ Fügen Sie in diesem ODER-Block eine weitere Bedingung ein und wählen Sie `Anza
 Mit einer Regel wie in dem Screenshot erkennt pretixSCAN ein Produkt als gültig, wenn es zum ersten Mal verwendet wird oder wenn es bereits am selben Tag verwendet wurde.
 Damit erhält der\*die Inhaber\*in des Tickets an einem selbst gewählten Kalendertag unbegrenzt oft Zutritt.
 
-### Zutritte an einer bestimmten Anzahl Tagen zulassen
+### Zutritte an einer bestimmten Anzahl Tage zulassen
 
-Dieser Abschnitt erläutert, wie Sie eine eigene Check-in-Regel einrichten, die den Zutritt an einer bestimmten Anzahl Tagen zulässt.
+Dieser Abschnitt erläutert, wie Sie eine eigene Check-in-Regel einrichten, die den Zutritt an einer bestimmten Anzahl Tage zulässt.
 Dazu markieren Sie das Kontrollkästchen "Mehrere Eintritte pro Ticket erlauben".
 
 Erstellen Sie einen UND-Block und fügen Sie darin eine Bedingung ein.
