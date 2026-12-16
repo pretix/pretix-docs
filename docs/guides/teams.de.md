@@ -89,7 +89,7 @@ Damit haben Sie Zugriff auf das Veranstalterkonto und die Veranstaltungen, wie v
 
 ![Seite mit dem Titel "Team-Einladung annehmen" mit Eingabefeld für die E-Mail-Adresse und Passwort und Buttons zur Registrierung bzw. für den Login.](../assets/screens/teams/accept-invitation.de.png "pretix Einladung annehmen Screenshot")
 
-Wenn Sie zu einem Team eingeladen wurden und bereits ein pretix-Benutzerkonto haben, können Sie sich in pretix einloggen und haben Zugriff auf das Veranstalterkonto und die Veranstaltungen, so wie die Berechtigungen im Team "Mitarbeiter*innen" es vorsehen.
+Wenn Sie zu einem Team eingeladen wurden und bereits ein pretix-Benutzerkonto haben, können Sie sich in pretix einloggen und haben Zugriff auf das Veranstalterkonto und die Veranstaltungen, wie von der einladenden Person vorgesehen.
 
 ## Zwei-Faktor-Authentifizierung erfordern
 
