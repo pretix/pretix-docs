@@ -169,7 +169,7 @@ All paths end in a green :fa3-check-circle: checkmark, representing a successful
 If you want a full-screen view of the visualization, hover the mouse over the flowchart and click the :fa3-window-maximize: "Maximize" button in the top right corner.
 
 You cannot make any changes to the visualization itself.
-If you want to make any further changes to your rule, click the :btn-icon:fa3-edit: Edit:.
+If you want to make any further changes to your rule, open the :btn-icon:fa3-edit: Edit: tab.
 
 ## Applications
 
