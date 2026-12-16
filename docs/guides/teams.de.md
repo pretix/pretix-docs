@@ -103,7 +103,8 @@ Das Mitglied kann diese Seite erst verlassen, wenn es 2FA aktiviert hat (und, fa
 
 Wenn Sie mehr über die erhöhte Sicherheit erfahren möchten, welche die Zwei-Faktor-Authentifizierung mit sich bringt, und wie Sie diese für Ihr Benutzerkonto einschalten, lesen Sie unseren Artikel zur [Zwei-Faktor-Authentifizierung](https://docs.pretix.eu/de/guides/two-factor-authentication/).
 
-## Zwei-Faktor-Authentifizierung gemäß der Anforderung einrichten
+## Zwei-Faktor-Authentifizierung gemäß Administrator-Vorgabe einrichten
+
 
 Wenn pretix Sie direkt nach dem Login zur Seite "Zwei-Faktor-Authentifizierung" weiterleitet und Sie keine andere Seite in pretix öffnen können, hat die Person, welche die Teams in Ihrem Veranstalterkonto verwaltet, die Option zur Verwendung der Zwei-Faktor-Authentifizierung verpflichtend für Ihr Benutzerkonto eingeschaltet.
 Um zu erfahren, wie Sie die Zwei-Faktor-Authentifizierung richtig einrichten, lesen Sie unseren Artikel zur [Zwei-Faktor-Authentifizierung](https://docs.pretix.eu/de/guides/two-factor-authentication/).
