@@ -58,7 +58,7 @@ Das leitet Sie auf eine Seite mit einer Übersicht der Team-Mitglieder weiter.
 
 !!! Note
   Wenn ein Team-Mitglied keine Berechtigung für einen Bereich des Systems hat, kann es eventuell trotzdem Daten dieses Bereichs einsehen, wenn dieser mit anderen Bereichen in pretix verknüpft ist.
-  Beispielsweise kann ein Team-Mitglied mit Berechtigung zum Zugriff auf die Bestellungen auch den Wertgutschein einsehen, der mit einer Bestellung angelegt oder zur Bezahlung einer Bestellung verwendet wurde.
+  Beispielsweise kann ein Team-Mitglied mit Zugriff auf Bestellungen auch den Wertgutschein einsehen, der mit einer bestimmten Bestellung angelegt oder zur Bezahlung einer bestimmten Bestellung verwendet wurde.
 
 ## Eine Person ins Team einladen
 
