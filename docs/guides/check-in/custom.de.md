@@ -90,7 +90,7 @@ Sie duplizieren einen Block zusammen mit den darin enthaltenen Regeln, indem Sie
 Wenn Sie eine eigene Check-in-Regel mit der Bedingung `Produkt` oder `Variante` einrichten, müssten Sie in dieser Regel alle Produkte bzw. Produktvarianten erfassen, die auf der Check-in-Liste vertreten sind.
 Ihre Check-in-Liste muss entweder Bedingungen enthalten, die **alle** Produkte und Produktvarianten abdecken, oder die Bedingungen `Produkt` und `Variante` **gar nicht** verwenden.
 
-Ein Beispiel: Sie haben eine Check-in-Liste namens "Default", die die Produkte "Standard-Ticket" und "Ermäßigtes Ticket" enthält.
+Ein Beispiel: Sie haben eine Check-in-Liste namens "Standard", die die Produkte "Standard-Ticket" und "Ermäßigtes Ticket" enthält.
 Sie richten eine eigene Check-in-Regel ein mit der Bedingung `Produkt` `ist eines von` `Standard-Ticket`.
 Auf der Seite wird nun das folgende Infofeld angezeigt:
 

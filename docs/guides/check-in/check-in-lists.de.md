@@ -25,7 +25,7 @@ Check-in-Listen gelten auf Veranstaltungsebene, Sie müssen also zuerst eine Ver
 
 Dieser Abschnitt erläutert, wie Sie Check-in-Listen einrichten und konfigurieren.
 
-Wenn Sie eine Veranstaltung erstellen, wird automatisch auch eine Standard-Check-in-Liste mit dem Namen "Default" angelegt.
+Wenn Sie eine Veranstaltung erstellen, wird automatisch auch eine Standard-Check-in-Liste mit dem Namen "Standard" angelegt.
 Diese Check-in-Liste enthält alle Ihre Produkte.
 Wenn die Veranstaltung nicht mehr als einen Bereich hat und es keine separaten Merch-Verkaufsstände, keine separaten Sitzungen, keinen beschleunigten Einlass und keine VIP-Tickets gibt, ist diese Liste ausreichend.
 Sie müssen daran nichts ändern.
@@ -35,7 +35,7 @@ Wenn Ihre Veranstaltung jedoch eine oder mehrere dieser Besonderheiten aufweist,
 Wenn Sie die Standardliste anzeigen oder ändern oder neue Listen erstellen möchten, navigieren Sie zu :navpath:Ihre Veranstaltung → :fa3-check-square-o: Check-in:.
 Sie gelangen zur Seite "Check-in-Listen".
 
-![Die Seite 'Check-in-Listen' enthält einen Erklärtext und Buttons zum Erstellen neuer Listen, zum Anzeigen verbundener Geräte und zum Zurücksetzen des Check-ins. Die Liste der Check-in-Listen enthält nur den Eintrag 'Default' sowie Buttons zum Anzeigen, Klonen, Simulieren, Bearbeiten und Löschen des Eintrags.](../../assets/screens/check-in/check-in-lists.de.png "Seite Check-in-Listen")
+![Die Seite 'Check-in-Listen' enthält einen Erklärtext und Buttons zum Erstellen neuer Listen, zum Anzeigen verbundener Geräte und zum Zurücksetzen des Check-ins. Die Liste der Check-in-Listen enthält nur den Eintrag 'Standard' sowie Buttons zum Anzeigen, Klonen, Simulieren, Bearbeiten und Löschen des Eintrags.](../../assets/screens/check-in/check-in-lists.de.png "Seite Check-in-Listen")
 
 Die folgenden Abschnitte führen Sie durch die Konfiguration von Check-in-Listen sowohl für unkomplizierte Anwendungsfälle als auch für komplexere Situationen.
 Nehmen Sie beispielsweise an, dass Sie die folgenden vier Produkttypen verkaufen:
@@ -62,7 +62,7 @@ Anderenfalls entfernen Sie die Markierung aus dem Kontrollkästchen und wählen 
 Wenn Sie beispielsweise einen Anwendungsfall wie unter [Allgemeine Verwendung](#allgemeine-verwendung) umsetzen möchten, markieren Sie die Kontrollkästchen neben den Standard-Zutrittstickets und lassen alle anderen Kontrollkästchen leer.
 Diese Liste verwenden Sie dann am Haupteingang Ihrer Veranstaltung.
 
-![Die Seite 'Check-in-Liste' zeigt auf dem Reiter 'Allgemein' den Namen 'Default' sowie Kontrollkästchen zur Einbeziehung von Bestellungen mit offener Zahlung, von allen Produkten oder nur von ausgewählten Produkten. Das Standard-Ticket und das ermäßigte Ticket sind gewählt, alle anderen Einträge nicht.](../../assets/screens/check-in/default.de.png "Check-in-Liste bearbeiten: Standard")
+![Die Seite 'Check-in-Liste' zeigt auf dem Reiter 'Allgemein' den Namen 'Standard' sowie Kontrollkästchen zur Einbeziehung von Bestellungen mit offener Zahlung, von allen Produkten oder nur von ausgewählten Produkten. Das Standard-Ticket und das ermäßigte Ticket sind gewählt, alle anderen Einträge nicht.](../../assets/screens/check-in/default.de.png "Check-in-Liste bearbeiten: Standard")
 
 Wenn Sie fertig sind, klicken Sie den Button :btn:Speichern:.
 
