@@ -82,7 +82,7 @@ In diesem Fall erscheint rechts in der Mitglieder-Liste neben der E-Mail-Adresse
 
 ![E-Mail "Sie wurden eingeladen...", mit dem Veranstalternamen "Tutorial Ltd." und dem Team "Staff" und einem Link, um die Einladung anzunehmen.](../assets/screens/teams/account-invitation.de.png "pretix Einladung Screenshot")
 
-Wenn Sie zum Team eingeladen wurden und noch kein pretix-Benutzerkonto haben, erhalten Sie eine E-Mail wie oben auf dem Screenshot zu sehen.
+Wenn Sie in ein Team eingeladen wurden und noch kein pretix-Benutzerkonto haben, erhalten Sie eine ähnliche E-Mail, wie oben auf dem Screenshot zu sehen ist.
 Wenn Sie den Link in der E-Mail klicken, werden Sie zu einem Dialogfenster weitergeleitet, in dem Sie ein Passwort angeben und den Button :btn:Registrieren: klicken können, um ein Konto anzulegen.
 Sie werden daraufhin zum Dashboard weitergeleitet, das folgende Nachricht anzeigt: "Willkommen zu pretix! Sie sind nun Mitglied vom Team "Mitarbeiter*innen".
 Damit haben Sie Zugriff auf das Veranstalterkonto und die Veranstaltungen, wie von der einladenden Person vorgesehen.
