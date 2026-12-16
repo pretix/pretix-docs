@@ -177,7 +177,7 @@ This section guides you through some useful applications of custom check-in rule
 
 ### Allowing unlimited entries on a single day
 
-This section explains how to set up a custom check-in rule to allow a certain number of entries per ticket.
+This section explains how to set up a custom check-in rule to allow unlimited entries on a single day.
 In order to do so, check the box next to "Allow multiple entries per ticket".
 
 Create an AND-bracket and add a condition within that bracket.
