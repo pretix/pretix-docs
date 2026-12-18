@@ -91,7 +91,7 @@ Damit haben Sie Zugriff auf das Veranstalterkonto und die Veranstaltungen, wie v
 
 Wenn Sie zu einem Team eingeladen wurden und bereits ein pretix-Benutzerkonto haben, können Sie sich in pretix einloggen und haben Zugriff auf das Veranstalterkonto und die Veranstaltungen, wie von der einladenden Person vorgesehen.
 
-## Zwei-Faktor-Authentifizierung erfordern
+## Zwei-Faktor-Authentifizierung verpflichtend machen
 
 Sie können alle Mitglieder eines Teams dazu verpflichten, die Zwei-Faktor-Authentifizierung zu verwenden.
 Dazu bearbeiten Sie ein Team oder legen Sie ein neues an.
