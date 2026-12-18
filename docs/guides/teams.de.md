@@ -61,7 +61,7 @@ Ein Klick auf den Button :btn:Speichern: erstellt das Team und führt Sie zu ein
 
 ## Eine Person ins Team einladen
 
-![Seite mit dem Titel "Team: Staff", die drei Mitglieder auflistet; neben zwei Mitgliedern wird ein E-Mail-Icon neben der Mail-Adresse angezeigt](../assets/screens/teams/team-invite.de.png "Team: Staff Screenshot")
+![Seite mit dem Titel "Team: Administratoren", die zwei Mitglieder auflistet; neben einem Mitglied wird ein E-Mail-Icon neben der Mail-Adresse angezeigt](../assets/screens/teams/team-invite.de.png "Team: Administratoren Screenshot")
 
 Navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-users: Teams: und wählen Sie das Team aus, für das Sie eine Einladung verschicken möchten.
 Sie können eine Person einladen, indem Sie die E-Mail-Adresse der Person in das Eingabefeld unterhalb der Mitgliederliste des Teams eingeben und rechts neben dem Eingabefeld den Button "Hinzufügen" klicken.
