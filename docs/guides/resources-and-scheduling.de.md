@@ -26,25 +26,25 @@ Die Arbeit mit dieser Erweiterung besteht aus folgenden Schritten:
  8. Alternativ Termine mit der Funktion [Schnellerfassung](#schnellerfassung) planen
 
 Die folgenden Abschnitte erklären diese Schritte ausführlich.
-Außerdem erklärt dieser Artikel, wie Sie eine [Terminplanung bestätigen oder ablehnen](#disposition-bestatigen-oder-ablehnen), je nach Verfügbarkeit der benötigten Ressourcen zum geplanten Termin.
+Dieser Artikel erklärt außerdem, wie Sie [eigene Buchungen über das pretix-Backend verwalten](#eigene-buchungen-uber-das-pretix-backend-verwalten) und wie Sie [Buchungen per E-Mail bestätigen oder ablehnen](#buchungen-per-e-mail-bestatigen-oder-ablehnen).
 Diese Information ist nützlich für diejenigen, die diese Ressource verwalten.
 
 ### Die Erweiterung aktivieren
 
-![Die Seite mit Erweiterungen zeigt eine Liste von Erweiterungen, darunter 'Ressourcen und Disposition' mit dem Hinweis 'Teile dieser Erweiterung können für Veranstaltungen individuell aktiviert oder deaktiviert werden' und dem violetten Button 'Aktivieren'.](../assets/screens/resources-scheduling/organizer-plugin.de.png "Veranstalter-Erweiterung für Ressourcen und Disposition")
+![Die Seite für Erweiterungen zeigt eine Liste der Erweiterungen, darunter 'Ressourcen und Disposition' mit dem Hinweis 'Teile dieser Erweiterung können für Veranstaltungen individuell aktiviert oder deaktiviert werden' und dem violetten Button 'Aktivieren'.](../assets/screens/resources-scheduling/organizer-plugin.de.png "Veranstalter-Erweiterung für Ressourcen und Disposition")
 
 Um die Erweiterung für Ihren Veranstalter zu nutzen, navigieren Sie zu :navpath:Ihre Veranstaltung → :fa3-wrench: Einstellungen → Erweiterungen:.
-Suchen Sie in der Liste nach der Erweiterung "Ressourcen und Disposition" und Klicken Sie auf den Button :btn:Aktivieren:.
+Suchen Sie in der Liste nach der Erweiterung "Ressourcen und Disposition" und klicken Sie auf den Button :btn:Aktivieren:.
 Falls die Erweiterung "Ressourcen und Disposition" bereits aktiv ist, sehen Sie daneben das grüne Tag ":fa3-check: Aktiv".
-Klicken Sie in diesem Fall den Button :btn:Veranstaltungen verwalten:.
+Klicken Sie in diesem Fall auf den Button :btn:Veranstaltungen verwalten:.
 
 ![Die Seite 'Veranstaltungen mit Ressourcen und Disposition' zeigt ein grünes Mitteilungsfeld mit dem Text 'Die Erweiterung Ressourcen und Disposition ist nun aktiv' sowie eine Liste von Veranstaltungen, für die die Erweiterung aktiviert oder deaktiviert werden kann.](../assets/screens/resources-scheduling/plugin-events.de.png "Veranstaltungen mit Ressourcen und Disposition")
 
 Über beide Buttons gelangen Sie zu einer Seite mit den Veranstaltungen dieses Veranstalters.
-Markieren Sie jede Veranstaltungsreihe, für die Sie die Erweiterung verwenden möchten, und Klicken Sie auf den Button :btn:Speichern:.
+Markieren Sie jede Veranstaltungsreihe, für die Sie die Erweiterung verwenden möchten, und klicken Sie auf den Button :btn:Speichern:.
 
 Alternativ können Sie die Erweiterung auch für eine einzelne Veranstaltungsreihe aktivieren, indem Sie zu :navpath:Ihre Veranstaltungsreihe → :fa3-wrench: Einstellungen → Erweiterungen: navigieren.
-Suchen Sie in der Liste nach der Erweiterung "Ressourcen und Disposition" und Klicken Sie auf den Button :btn:Aktivieren:.
+Suchen Sie in der Liste nach der Erweiterung "Ressourcen und Disposition" und klicken Sie auf den Button :btn:Aktivieren:.
 Falls die Erweiterung bereits aktiv ist, sehen Sie daneben das grüne Tag ":fa3-check: Aktiv".
 
 ### Ressourcentypen erstellen
@@ -119,10 +119,10 @@ Ressourcen sind in der Regel nicht austauschbar.
 Eine oder mehrere Eigenschaften, die für Buchungen relevant sind, können sich von Ressource zu Ressource unterscheiden.
 Beispielsweise sprechen die Guides eines Museums unterschiedliche Sprachen, kennen sich mit unterschiedlichen Ausstellungen aus oder können gut mit unterschiedlichen Zielgruppen umgehen.
 Konferenzräume bieten nicht immer ausreichend Platz, die nötige Bestuhlung oder die gewünschte technische Ausstattung.
-Sie können pretix benutzen, um für das Planen von Terminen den Überblick über diese Eigenschaften zu behalten.
+Mit pretix können Sie diese Eigenschaften beim Planen von Terminen berücksichtigen.
 
 Um die Eigenschaften eines Ressourcentyps zu bearbeiten, navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-briefcase: Ressourcen → Typen:.
-Klicken Sie den Bearbeitungsbutton :btn-icon:fa3-edit:: neben dem Ressourcentyp in der Liste.
+Klicken Sie auf den Bearbeitungsbutton :btn-icon:fa3-edit:: neben dem Ressourcentyp in der Liste.
 Unter der Überschrift "Eigenschaften" können Sie die Eigenschaften verwalten.
 Alternativ können Sie die Eigenschaften schon beim Erstellen eines neuen Ressourcentyps angeben.
 
@@ -134,11 +134,11 @@ Die Guides beherrschen unterschiedliche Sprachen und kennen sich mit unterschied
     Anders als die meisten benutzerdefinierten Texte in pretix sind Ressourcen-Eigenschaften und deren Werte immer einsprachig.
     Das gilt unabhängig von Ihren Einstellungen bei der Lokalisierung.
 
-In diesem Fall Klicken Sie auf den Button :btn-icon:fa3-plus: Eigenschaft hinzufügen:.
+In diesem Fall klicken Sie auf den Button :btn-icon:fa3-plus: Eigenschaft hinzufügen:.
 Geben Sie bei "Name" `Sprachen` ein.
 Geben Sie als "Wert" `Deutsch` ein.
 Klicken Sie auf den Button the :btn-icon:fa3-plus: Neuen Wert hinzufügen: und geben Sie in das neue Feld `Englisch` ein.
-Klicken Sie erneut denselben Button und geben Sie in das neue Feld `Toki Pona` ein.
+Klicken Sie erneut auf denselben Button und geben Sie in das neue Feld `Toki Pona` ein.
 Ihr Ressourcentyp "Guide" hat jetzt die Eigenschaft "Sprachen" mit den möglichen Werten `Deutsch`, `Englisch` und `Toki Pona`.
 
 Diese Werte für eine Eigenschaft schließen sich nicht gegenseitig aus.
@@ -150,15 +150,15 @@ Klicken Sie auf den Button :btn-icon:fa3-plus: Eigenschaft hinzufügen:.
 Geben Sie bei "Name" `Kenntnisse` ein.
 Geben Sie als "Wert" `Griechenland` ein.
 Klicken Sie auf den Button :btn-icon:fa3-plus: Neuen Wert hinzufügen: und geben Sie in das neue Feld `Ägypten` ein.
-Klicken Sie denselben Button erneut und geben Sie in das neue Feld `Sumer` ein.
+Klicken Sie erneut auf denselben Button und geben Sie in das neue Feld `Sumer` ein.
 Ihr Ressourcentyp "Guide" verfügt jetzt über die Eigenschaft "Kenntnisse", die die Werte `Griechenland`, `Ägypten` oder `Sumer` annehmen kann.
 
-Wenn Sie alles wie gewünscht eingegeben haben, Klicken Sie auf den Button :btn:Speichern:.
+Wenn Sie alles wie gewünscht eingegeben haben, klicken Sie auf den Button :btn:Speichern:.
 
 Um eine Eigenschaft zu entfernen, klicken Sie neben der Eigenschaft auf den Button :btn-icon:fa3-minus-circle: Entfernen:.
 Daraufhin wird ein Feld mit den Ressourcen angezeigt, die von dieser Änderung betroffen wären.
 Wenn Sie die Eigenschaft entfernen, ist sie für die betreffenden Ressourcen nicht mehr verfügbar; das gilt ebenso für alle dafür definierten Werte.
-Wenn Sie sicher sind, dass Sie die Eigenschaft löschen möchten, klicken Sie :btn:Ja, Eigenschaft löschen:, um die Löschung zu bestätigen.
+Wenn Sie sicher sind, dass Sie die Eigenschaft löschen möchten, klicken Sie auf :btn:Ja, Eigenschaft löschen:, um die Löschung zu bestätigen.
 
 ### Konkrete Ressourcen verwalten
 
@@ -193,13 +193,14 @@ Wenn diese Option aktiv ist, erhält der Buchungsvorgang einen zusätzlichen Sch
 Immer wenn Sie eine Buchung erstellen, sendet pretix eine E-Mail und eine Benachrichtigung an die Stelle, die die Ressource verwaltet.
 Diese kann die Buchung dann entweder bestätigen oder ablehnen.
 
-Wenn Sie alle Optionen nach Bedarf gewählt haben, Klicken Sie auf den Button :btn:Speichern und mit mehr Einstellungen fortfahren:.
+Wenn Sie alle Optionen nach Bedarf gewählt haben, klicken Sie auf den Button :btn:Speichern und mit mehr Einstellungen fortfahren:.
 
 Wenn es sich bei der Ressource um eine Sache oder einen Ort handelt, vergeben Sie dafür einen eindeutigen Identifikator, etwa eine Raumnummer oder eine Inventarnummer.
 Wählen Sie die "Sprache", die zu der Person oder dem Team passt, die für die Ressource zuständig sind.
-Wenn Sie alle Optionen nach Bedarf gewählt haben, Klicken Sie auf den Button :btn:Speichern und mit mehr Einstellungen fortfahren:.
+Wenn Sie alle Optionen nach Bedarf gewählt haben, klicken Sie auf den Button :btn:Speichern und mit mehr Einstellungen fortfahren:.
 
-![Seite mit dem Titel 'Guide: Alex Mustermensch'. Die Seite enthält dieselben Einstellungen wie die vorherige Seite, zusätzlich aber Optionen, um für diese Ressource Eigenschaften anzugeben und Regeln für ihre Verfügbarkeit zu definieren. Die verfügbaren Zeitfenster sind in der Kalenderansicht grün dargestellt. Der Dienstag hat verfügbare und nicht verfügbare Zeitfenster und ist gelb dargestellt.](../assets/screens/resources-scheduling/edit-guide.de.png "Guide bearbeiten")
+![Seite mit dem Titel 'Guide: Alex Mustermensch'. Die Seite enthält dieselben Einstellungen wie die vorherige Seite, zusätzlich aber Optionen, um für diese Ressource Eigenschaften anzugeben und Regeln für ihre Verfügbarkeit zu definieren. Die verfügbaren Zeitfenster sind in der Kalenderansicht grün dargestellt.
+Der Dienstag hat verfügbare und nicht verfügbare Zeitfenster und ist gelb dargestellt.](../assets/screens/resources-scheduling/edit-guide.de.png "Guide bearbeiten")
 
 Die Vorgehensweise, um eine Stelle für die Ressourcenverwaltung anzugeben, unterscheidet sich abhängig davon, ob die Ressource im Modus "Mensch" oder "Ort oder Sache" ist.
 
@@ -207,50 +208,60 @@ Wenn Sie eine **menschliche** Ressource erstellen, enthält die Seite das Feld "
 Geben Sie in dieses Feld die E-Mail-Adresse des dazugehörigen pretix-Benutzerkontos ein.
 
 Wenn die eingegebene E-Mail-Adresse noch nicht zu einem pretix-Benutzerkonto gehört, verschickt pretix eine Einladung an diese Adresse.
-Dies ist ähnlich wie die pretix-Einladungen, wenn Sie [jemanden in Ihr Team einladen](teams.md#inviting-someone-to-your-team).
+Diese Einladung ähnelt jenen, die pretix verschickt, wenn Sie [jemanden in Ihr Team einladen](teams.md#inviting-someone-to-your-team).
 
 Wenn die Ressource ein **Ort** oder eine **Sache** ist, sehen Sie oben auf der Seite den Button :btn-icon:fa3-users: Manager:.
-Klicken Sie diesen Button.
+Klicken Sie auf diesen Button.
 Damit gelangen Sie zu einer Seite mit allen Manager\*innen für diese Ressource.
 Geben Sie die E-Mail-Adresse des pretix-Benutzerkontos einer der Personen ein, die diese Ressource verwalten.
 Klicken Sie auf den Button :btn-icon:fa3-plus: Hinzufügen:.
 
 Wiederholen Sie diesen Schritt für jede Person, die die Ressource verwaltet.
 Gehen Sie in Ihrem Browser einen Schritt zurück oder navigieren Sie zu :navpath:Ihr Veranstalter → :fa3-briefcase: Ressourcen:.
-Klicken Sie den Ressourcentyp und dann die Ressource.
+Klicken Sie auf den Ressourcentyp und dann auf die Ressource.
 
 Weisen Sie unter "Eigenschaften" der Ressource Eigenschaften zu.
-Ein Beispiel: Wenn Sie einen Guide hinzufügen und diese Person Deutsch und Toki Pona spricht, klicken Sie das Feld "Sprachen" und wählen Sie `Deutsch` und `Toki Pona`.
+Ein Beispiel: Wenn Sie einen Guide hinzufügen und diese Person Deutsch und Toki Pona spricht, klicken Sie auf das Feld "Sprachen" und wählen Sie `Deutsch` und `Toki Pona`.
 
-Wenn Sie die Ressource wie gewünscht konfiguriert haben, Klicken Sie auf den Button :btn:Speichern:.
+Wenn Sie die Ressource wie gewünscht konfiguriert haben, klicken Sie auf den Button :btn:Speichern:.
 Der Button :btn:Speichern: hat keinen Einfluss auf die Verfügbarkeitseinstellungen in der rechten Seitenhälfte.
 Der nächste Artikel erklärt, wie Sie diese nutzen.
 
 #### Verfügbarkeit einer Ressource festlegen
 
 Definieren Sie unter "Verfügbarkeitsplan", wann die Ressource verfügbar ist.
-Klicken Sie auf den Button :btn-icon:fa3-plus: Neue Regel hinzufügen:.
-Das öffnet ein Popup, in dem Sie eine Verfügbarkeitsregel neu hinzufügen oder bearbeiten können.
+Klicken Sie auf den Button :btn-icon:fa3-plus: Verfügbarkeit hinzufügen:.
+Das öffnet ein Popup mit dem Namen "Verfügbarkeit hinzufügen".
 
-![Vor der Seite liegt ein Popup-Fenster mit dem Titel 'Verfügbarkeitsregel bearbeiten'. Unter 'Zeitplan' gibt es Eingabefelder für Start, Ende, Wochentage und Zeitzone. Unter 'Zeitraum' gibt es Eingabefelder für Start- und Endzeit sowie unter 'Verfügbar' zwei Radiobuttons für die Optionen 'Ressource ist verfügbar' und 'Ressource ist nicht verfügbar'.](../assets/screens/resources-scheduling/availability.de.png "Verfügbarkeitsregel bearbeiten")
+![Vor der Seite liegt ein Popup-Fenster mit dem Titel 'Verfügbarkeit hinzufügen'. Es enthält Einstellungen für den Status (Verfügbar bzw. Nicht verfügbar), Datum, Uhrzeit, Wiederholungen an bestimmten Wochentagen, ein Enddatum und die Zeitzone.](../assets/screens/resources-scheduling/availability.de.png "Verfügbarkeitsregel neu hinzufügen")
 
-In unserem Beispiel ist die Verfügbarkeit des Guides von Juli bis September 2027 gleichbleibend.
+In unserem Beispiel ist die Verfügbarkeit des Guides von Januar bis September 2027 gleichbleibend.
 Die Person arbeitet von Montag bis Freitag von 9 bis 17 Uhr.
 Dienstags zwischen 12 und 14 Uhr ist sie wegen der wöchentlichen Teambesprechung allerdings nicht verfügbar.
 
-Für diese Konstellation geben Sie bei "Start" das Datum `2027-07-01` und bei "Ende" `2027-09-30` ein.
-Wählen Sie alle Tage von Montag bis Freitag.
-Geben Sie unter "Zeitraum" bei "Start" `09:00:00` und bei "Ende" `17:00:00` ein.
-Klicken Sie im Popup-Fenster den Button :btn:Speichern:.
+Wählen Sie in diesem Fall oben die Option :btn-icon:fa3-check: Verfügbar:.
+Geben Sie bei "Datum" `2027-07-01` ein.
+Geben Sie bei "Zeit" `09:00:00` bis `17:00:00` ein.
+Markieren Sie das Kontrollkästchen neben "Wiederhole wöchentlich".
+Wählen Sie bei "Wiederhole am" alle Tage von Montag bis Freitag.
+Geben Sie bei "Bis" das Datum `2027-09-30` ein.
+Klicken Sie im Popup-Fenster auf den Button :btn:Speichern:.
 
-Klicken Sie erneut den Button :btn-icon:fa3-plus: Hinzufügen:.
-Geben Sie bei "Start" und "Ende" dieselben Datumsangaben ein wie oben.
-Markieren Sie "Dienstag".
-Geben Sie als Uhrzeit bei "Start" `12:00:00` und bei "Ende" `14:00:00` ein.
-Wählen Sie bei "Verfügbar" die Option "Ressource ist nicht verfügbar".
-Klicken Sie im Popup-Fenster den Button :btn:Speichern:.
+Wenn Sie hinterlegen möchten, wann die Ressource nicht verfügbar ist, klicken Sie noch einmal auf den Button :btn-icon:fa3-plus:Verfügbarkeit hinzufügen:.
+Wählen Sie oben im Bildschirm die Option :btn-icon:fa3-ban: Nicht verfügbar:.
+Geben Sie bei "Datum" `2027-07-01` ein.
+Geben Sie bei "Zeit" `12:00:00` bis `14:00:00` ein.
+Markieren Sie das Kontrollkästchen neben "Wiederhole wöchentlich".
+Wählen Sie bei "Wiederhole am" den Dienstag.
+Geben Sie bei "Bis" das Datum `2027-09-30` ein.
+Klicken Sie im Popup-Fenster auf den Button :btn:Speichern:.
 
 Die Kalenderansicht zeigt unter "Resultierende Verfügbarkeit" jetzt die Zeiten an, zu denen diese Ressource verfügbar ist.
+Unter "Verfügbarkeitsplan" finden Sie auf dieser Seite alle Wochenregeln und Einmal-Schichten für den Monat, der in der Kalenderansicht gewählt ist.
+
+Sie können auch einmalige Daten und Uhrzeiten definieren, zu denen die Ressource verfügbar oder nicht verfügbar ist.
+Dazu definieren Sie eine Verfügbarkeit und lassen das Kontrollkästchen neben "Wiederhole wöchentlich" leer.
+Im Popup-Fenster werden dadurch nur solche Optionen angezeigt, die sinnvoll für Einzeltermine sind, nicht für sich wiederholende Muster.
 
 #### Ressourcen löschen und reaktivieren
 
@@ -262,12 +273,12 @@ Alternativ können Sie auch auf den Namen der Ressource klicken und anschließen
 Falls Sie diese Ressource noch nie für Veranstaltungen eingeplant haben, löscht pretix die Ressource komplett.
 Falls Sie diese Ressource bereits für Veranstaltungen eingeplant haben, behält pretix einen Datensatz für diese Ressource.
 Sie können diesen Datensatz anzeigen, indem Sie zu dem Untermenü für den betreffenden Ressourcentyp navigieren.
-Wählen Sie bei "Status der Ressource" die Option `Gelöschte Ressourcen` oder `Alle Ressourcen` und Klicken Sie auf den Button :btn-icon:fa3-filter: Filter:.
+Wählen Sie bei "Status der Ressource" die Option `Gelöschte Ressourcen` oder `Alle Ressourcen` und klicken Sie auf den Button :btn-icon:fa3-filter: Filter:.
 Die Seite zeigt gelöschte Ressourcen mit durchgestrichenem Namen an.
 
-Wenn Sie eine Ressource wieder aktivieren möchten, klicken Sie ihren Namen.
-Klicken Sie auf der Seite für diese konkrete Ressource den Button :btn-icon:fa3-rotate-right: Löschen rückgängig machen:.
-Bestätigen Sie dies, indem Sie den Button :btn:Reaktivieren: klicken.
+Wenn Sie eine Ressource wieder aktivieren möchten, klicken Sie auf ihren Namen.
+Klicken Sie auf der Seite für diese konkrete Ressource auf den Button :btn-icon:fa3-rotate-right: Löschen rückgängig machen:.
+Bestätigen Sie dies, indem Sie auf den Button :btn:Reaktivieren: klicken.
 Nun können Sie diese Ressource wieder für Termine einplanen.
 
 ### Ein Produkt für die Disposition erstellen
@@ -319,7 +330,7 @@ Klicken Sie auf den Button :btn:Speichern:.
     Es ist sinnvoll, für die Disposition Termine anzulegen, wenn Sie für die Öffentlichkeit wiederkehrende Termine anbieten.
     Wenn Sie jedoch Termine mit Gruppen oder Einzelpersonen vereinbaren, ist es eventuell bequemer, die Funktion [Schnellerfassung](#schnellerfassung) zu nutzen.
 
-Navigieren Sie zu :navpath:Ihre Veranstaltungsreihe → :fa3-calendar:Termine: und Klicken Sie auf den Button :btn-icon:fa3-plus: Mehrere neue Termine erstellen:.
+Navigieren Sie zu :navpath:Ihre Veranstaltungsreihe → :fa3-calendar:Termine: und klicken Sie auf den Button :btn-icon:fa3-plus: Mehrere neue Termine erstellen:.
 Richten Sie die Termine entsprechend Ihren Anforderungen ein.
 Allgemeine Informationen zum Anlegen von Terminen finden Sie unter [Termine in der Veranstaltungsreihe erstellen und bearbeiten](event-series.de.md#termine-in-der-veranstaltungsreihe-erstellen-und-bearbeiten).
 
@@ -337,29 +348,31 @@ Wir empfehlen, die Tickets für die Führung als Zusatzprodukte zum Produkt "Fü
 
 Um einen Überblick über die Disposition für Ihre Veranstaltungsreihe zu erhalten, navigieren Sie zu :navpath:Ihre Veranstaltung → :fa3-calendar: Disposition → Übersicht:.
 
-Um Terminen die benötigten Ressourcen zuzuweisen, klicken Sie :btn:Termine mit fehlender Ressourceneinteilung:.
+Um Terminen die benötigten Ressourcen zuzuweisen, klicken Sie auf :btn:Termine mit fehlender Ressourceneinteilung:.
 Sie gelangen zur Seite "Termine mit fehlenden Ressourcen" und sehen hier alle Termine, deren Ressourcenbedarf noch nicht erfüllt ist.
 Hier sollten alle Termine aufgeführt sein, die Sie im vorigen Schritt erstellt haben.
 
 ![Die Seite 'Termine mit fehlenden Ressourcen' listet mehrere Termine namens 'Kids guided tour on Ancient Egypt (eng)' auf sowie deren Start- und Endzeiten, den Ressourcenbedarf, Bestellungen und Buttons zum Anzeigen von Bestellungen für diesen Termin oder zum Bearbeiten des Termins. Die Einträge haben bei 'Ressourcenbedarf' ein X.](../assets/screens/resources-scheduling/dates-missing-resources.de.png "Termine mit fehlenden Ressourcen")
 
-Klicken Sie einen der Termine.
+Klicken Sie auf einen der Termine.
 Unter "Zusätzliche Einstellungen" finden Sie die Einstellungen für "Zeitplan".
-Es gibt ein Feld für jeden Ressourcentyp, der von einem der Produkte benötigt wird, die diesem Termin zugewiesen sind.
-Der Text unter dem Feld führt die benötigten Eigenschaften der Ressource auf.
-Klicken Sie das Feld und wählen Sie die konkrete Ressource, die Sie dem Termin zuweisen möchten.
+Es gibt einen Eintrag für jeden Ressourcentyp, der von einem der Produkte benötigt wird, die diesem Termin zugewiesen sind.
+Für jeden Eintrag sind die benötigten Eigenschaften der Ressource aufgeführt.
+Klicken Sie neben dem Eintrag auf den Button :btn-icon:fa3-edit: Auswählen:.
+Dadurch wird ein Popup-Fenster mit detaillierten Angaben zu den verfügbaren und nicht verfügbaren Ressourcen aufgerufen.
 
-![Unteres Ende der Seite mit Termineinstellungen. Im Abschnitt 'Additional settings' ist der Bereich 'Schedule' mit dem Dropdown-Menü 'Guide'. Das Dropdown-Menü ist geöffnet und zeigt die Einträge 'Jamie Doe' mit den Eigenschaften 'English, Toki Pona, Adults, Teenagers, Children, Egypt, Sumer · requires confirmation'](../assets/screens/resources-scheduling/assign-resource.png "Ressource zuweisen")
+![Am Ende der Seite mit Datumseinstellungen ist ein Popup-Fenster mit dem Titel 'Ressource auswählen' geöffnet, das komplexe Angaben zu Ressourcen, ihrer Verfügbarkeit, gleichzeitige Buchungen und Eigenschaften zeigt. Die Ressourcen sind in diesem Fall Guides. Sie sind mit Namen aufgeführt, ergänzt durch die Eigenschaften 'Audiences', 'Knowledge' und 'Language'.](../assets/screens/resources-scheduling/assign-resource.de.png "Eine Ressource zuweisen")
 
 Angenommen, Ihr Termin erfordert eine Ressource des Typs "Guide".
 Die benötigten Eigenschaften sind "Kinder", "Ägypten" und "Englisch".
-Klicken Sie das Feld.
+Klicken Sie auf den Button :btn-icon:fa3-edit: Auswählen:.
 
-Ein Dropdown-Menü wird geöffnet und zeigt alle Ressourcen des Typs "Guide".
+Ein Dropdown-Menü wird aufgerufen, das die verfügbaren Ressourcen ganz oben, die nicht verfügbaren Ressourcen darunter und fehlende Eigenschaften ganz unten aufführt.
 Neben jedem Eintrag werden Tags angezeigt, die Ihnen helfen, eine geeignete Ressource auszuwählen:
 `gleichzeitige Buchung`, `Verfügbarkeit unbekannt`, `nicht verfügbar` oder `erfüllt nicht alle Bedingungen`.
-Falls keines dieser Probleme vorliegt, hat der Eintrag keines dieser Tags.
-Wählen Sie einen Eintrag ohne solche Problem-Tags.
+In einer Zeitleiste sind Verfügbarkeiten und etwaige Probleme farblich gekennzeichnet.
+Wählen Sie unter "Verfügbare Ressourcen" einen der Einträge.
+Wenn keine Ressourcen verfügbar sind, müssen Sie entweder das vorgesehene Datum ändern oder eine andere Lösung finden.
 
 Klicken Sie auf den Button :btn:Speichern:.
 Dadurch schickt die Kontakt-E-Mail-Adresse der Veranstaltung eine E-Mail an die für diese Ressource zuständige Verwaltung.
@@ -409,38 +422,64 @@ Wenn Sie das Kontrollkästchen "Bestellung anlegen" nicht markiert haben, übers
 Wählen Sie den Verkaufskanal für diese Bestellung.
 Geben Sie bei "Mengen" an, wie viele Produkte über diese Bestellung verkauft werden, und wie viel das einzelne Produkt kostet.
 Sie können auch eine "E-Mail-Adresse" für diese Bestellung angeben.
-Klicken Sie dann den Button :btn:Fortfahren:.
+Klicken Sie dann auf den Button :btn:Fortfahren:.
 
-![Die Seite 'Schnellerfassung 4/4' zeigt die Option zum Zuweisen einer Ressource namens 'Guide' und zeigt 'Ressourcenbedarf: Children, Egypt, English.](../assets/screens/resources-scheduling/quick-entry4.de.png "Schnellerfassung 4/4")
+![Die Seite 'Schnellerfassung 4/4' zeigt ein Popup-Fenster mit dem Titel 'Ressource auswählen', das komplexe Angaben zu Ressourcen, ihrer Verfügbarkeit, gleichzeitige Buchungen und Eigenschaften enthält. Die Ressourcen sind in diesem Fall Guides. Sie sind mit Namen aufgeführt, ergänzt durch die Eigenschaften 'Audiences', 'Knowledge' und 'Language'.](../assets/screens/resources-scheduling/quick-entry4.de.png "Schnellerfassung 4/4")
 
 Im letzten Schritt der Schnellerfassung wählen Sie die für den Termin benötigten Ressourcen.
-Die benötigten Eigenschaften werden unter dem Feld angezeigt.
-Klicken Sie darauf.
-Ein Dropdown-Menü wird geöffnet und zeigt alle Ressourcen des Typs "Guide".
+Die benötigten Eigenschaften sind neben der Ressource aufgeführt.
+Klicken Sie auf den Button :btn-icon:fa3-edit: Auswählen:.
+
+Ein Dropdown-Menü wird aufgerufen, das die verfügbaren Ressourcen ganz oben, die nicht verfügbaren Ressourcen darunter und fehlende Eigenschaften ganz unten aufführt.
 Neben jedem Eintrag werden Tags angezeigt, die Ihnen helfen, eine geeignete Ressource auszuwählen:
 `gleichzeitige Buchung`, `Verfügbarkeit unbekannt`, `nicht verfügbar` oder `erfüllt nicht alle Bedingungen`.
-Falls keines dieser Probleme vorliegt, hat der Eintrag keines dieser Tags.
-Wählen Sie einen Eintrag ohne solche Problem-Tags.
+In einer Zeitleiste sind Verfügbarkeiten und etwaige Probleme farblich gekennzeichnet.
+Wählen Sie unter "Verfügbare Ressourcen" einen der Einträge.
+Wenn keine Ressourcen verfügbar sind, müssen Sie entweder einen anderen Termin wählen oder eine andere Lösung finden.
 
 Klicken Sie dann auf den Button :btn:Speichern:.
 Wenn Sie eine Bestellung angelegt haben, gelangen Sie zur Seite für diese Bestellung.
 Wenn Sie keine Bestellung angelegt haben, gelangen Sie zur Übersicht für die Disposition.
 
-### Disposition bestätigen oder ablehnen
+### Eigene Buchungen über das pretix-Backend verwalten
+
+!!! Note
+    Die Personen, die bei Ihnen Ressourcen verwalten, müssen kein pretix-Benutzerkonto haben.
+    Sie können Buchungen auch per E-Mail bestätigen oder ablehnen.
+    Weitere Informationen finden Sie im Abschnitt über das [Bestätigen oder Ablehnen von Buchungen per E-Mail](#buchungen-per-e-mail-bestatigen-oder-ablehnen).
+
+Wenn Sie Ressourcen verwalten und ein pretix-Benutzerkonto haben, können Sie Buchungen über das pretix-Backend verwalten.
+Dazu melden Sie sich beim pretix-Konto an und navigieren zu :rootnavpath::fa3-briefcase: Ressourcen → Ressourcen:.
+Auf dieser Seite sind alle Ressourcen aufgeführt, die Ihnen zur Verwaltung zugewiesen sind.
+
+![Die Seite 'Ihre Ressourcen' zeigt Optionen zum Filtern nach Veranstalter und Ressourcentyp und führt die Ressourcen 'Alex Mustermensch' (ein Guide) und 'Auditorium Maximum' (ein Konferenzraum) auf.](../assets/screens/resources-scheduling/your-resources.de.png "Ihre Ressourcen")
+
+Über die Buttons neben jedem Listeneintrag können Sie die Buchungen und Verfügbarkeiten für jede Ressource anzeigen und bearbeiten.
+Um einen Überblick über die Buchungen aller von Ihnen verwalteten Ressourcen zu erhalten, navigieren Sie zu :rootnavpath::fa3-briefcase: Ressourcen → Buchungen:.
+Um eine Buchung zu bestätigen, klicken Sie daneben auf den grünen Button :btn-icon:fa3-check::.
+Um eine Buchung abzulehnen, klicken Sie stattdessen auf den roten Button :btn-icon:fa3-times::.
+
+![Die Seite 'Ihre Ressourcen' zeigt Optionen zum Filtern nach vergangenen oder zukünftigen Buchungen, Status und Ressource an und zeigt eine Liste mit Buchungen für eine 'Führung', eine 'Kids guided tour on Ancient Egypt' und eine 'Vorlesung'.](../assets/screens/resources-scheduling/bookings.de.png "Buchungen")
+
+### Buchungen per E-Mail bestätigen oder ablehnen
+
+!!! Note
+    Wenn Sie Ressourcen verwalten und ein pretix-Benutzerkonto haben, können Sie Ihre Buchungen bequemer über das pretix-Backend verwalten.
+    Weitere Informationen finden Sie im Abschnitt [Eigene Buchungen über das pretix-Backend verwalten](#eigene-buchungen-uber-das-pretix-backend-verwalten).
 
 Wenn jemand in pretix einem Termin eine Ressource zuweist, sendet der Server eine E-Mail an die Personen, die diese Ressource verwalten.
-Im Anhang der E-Mail befindet sich eine .ics-Datei, mit der sie den Termin in ihren Kalender übernehmen können.
+Im Anhang der E-Mail befindet sich eine .ics-Datei, mit der Sie den Termin in ihren Kalender übernehmen können.
 
 ![E-Mail von pretix mit dem Standardinhalt, wie er in den Einstellungen für den Ressourcentyp definiert wurde: Informationen zum Termin und Links zum Bestätigen oder Ablehnen der Planung.](../assets/screens/resources-scheduling/confirm-scheduling.de.png "E-Mail mit Bitte um Rückmeldung")
 
-Um die geplante Disposition zu bestätigen, klicken Sie den Link, der mit `confirm` endet.
+Um die geplante Disposition zu bestätigen, klicken Sie auf den Link, der mit `confirm` endet.
 Dieser leitet Sie zu einer Webseite mit der Mitteilung "Danke für Ihre Antwort, der Veranstalter wird informiert".
 Der pretix-Server sendet die Bestätigung dann auch per E-Mail an die Personen, die die Ressource verwalten.
 Sowohl in der Dispositionsübersicht als auch auf der Seite für den betreffenden Termin wird angezeigt, dass die Anforderungen für den Termin erfüllt sind.
 
 ![E-Mail von pretix mit dem Standardinhalt, wie er in den Einstellungen für den Ressourcentyp definiert wurde: Die E-Mail informiert, dass Alex Mustermensch eingeplant wurde.](../assets/screens/resources-scheduling/scheduled.de.png "E-Mail-Bestätigung")
 
-Um die geplante Disposition abzulehnen, klicken Sie den Link, der mit `deny` endet.
+Um die geplante Disposition abzulehnen, klicken Sie auf den Link, der mit `deny` endet.
 Auch dieser leitet Sie zu einer Webseite mit der Mitteilung "Danke für Ihre Antwort, der Veranstalter wird informiert".
 Der pretix-Server verschickt keine E-Mail mit Bestätigung.
 Die Anforderung für den Termin bleibt offen.
@@ -463,3 +502,7 @@ Wenn Sie dieses Kontrollkästchen markieren, zeigt der Shop alle Termine an, zu 
 
 Klicken Sie auf den Button :btn:Speichern:.
 Wiederholen Sie diese Schritte für jedes Produkt, das den Zutritt zu einem Termin gewährt, der nicht im Kalender angezeigt wird.
+
+## Weitere Informationen
+
+Informationen zum Umgang mit der Funktion "Ressourcen und Disposition" über die REST-API von pretix finden Sie in unserer Entwicklerdokumentation auf der Seite ["Scheduling"](https://docs.pretix.eu/dev/api/resources/scheduling.html).
