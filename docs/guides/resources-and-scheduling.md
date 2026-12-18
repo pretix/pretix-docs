@@ -419,7 +419,7 @@ Then, click the :btn:Continue: button.
 ![Page titled 'Quick entry 4/4', displaying a popup titled 'Choose resource', listing complex information on resources, their availabilities, conflicting bookings, and properties. In this case, the resources are guides. The page lists their names along with their properties 'Audiences', 'Knowledge', and 'Language'.](../assets/screens/resources-scheduling/quick-entry4.png "Quick entry 4/4")
 
 On the last step of the quick entry, select the resources necessary for the date.
-The required properties are listed next to the property.
+The required properties are listed next to the resource.
 Click the :btn-icon:fa3-edit: Select: button.
 
 A drop-down menu opens, listing available resources at the top, unavailable resources below that, and missing properties at the bottom.
@@ -444,7 +444,7 @@ If a resource manager has a pretix user account, then they can manage their upco
 In order to do so, log into your pretix account and navigate to :rootnavpath::fa3-briefcase: Resources → Resources:.
 This page lists all resources to which you are assigned as a manager.
 
-![Page titled 'Bookings', displaying options for filtering by organizer and resource type, and listing the resources 'Morgan Doe' (a Guide) and 'Auditorium Maximum' (a Conference room)](../assets/screens/resources-scheduling/your-resources.png "Your Resources")
+![Page titled 'Your resources', displaying options for filtering by organizer and resource type, and listing the resources 'Morgan Doe' (a Guide) and 'Auditorium Maximum' (a Conference room)](../assets/screens/resources-scheduling/your-resources.png "Your Resources")
 
 You can use the buttons next to each entry in the list to view and edit bookings and availabilities for each resource.
 In order to get an overview of all bookings for all resources managed by you, navigate to :rootnavpath::fa3-briefcase: Resources → Bookings:.
