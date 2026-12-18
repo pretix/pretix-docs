@@ -163,7 +163,8 @@ Zeile 2
 > 
 > Zeile 2
 
-Zwei Leerzeichen am Ende einer Zeile erzeugen einen Zeilenumbruch ohne Abstand zwischen den Zeilen. Alternativ kann der HTML tag ``<br>`` genutzt werden.  
+Zwei Leerzeichen am Ende einer Zeile erzeugen einen Zeilenumbruch ohne Abstand zwischen den Zeilen.
+Alternativ können Sie das HTML-Tag `<br>` nutzen:
 
 ``` markdown
 Zeile 1  
