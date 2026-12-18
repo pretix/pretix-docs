@@ -84,7 +84,7 @@ In diesem Fall erscheint rechts in der Mitglieder-Liste neben der E-Mail-Adresse
 
 Wenn Sie in ein Team eingeladen wurden und noch kein pretix-Benutzerkonto haben, erhalten Sie eine ähnliche E-Mail, wie oben auf dem Screenshot zu sehen ist.
 Wenn Sie den Link in der E-Mail klicken, werden Sie zu einem Dialogfenster weitergeleitet, in dem Sie ein Passwort angeben und den Button :btn:Registrieren: klicken können, um ein Konto anzulegen.
-Sie werden daraufhin zum Dashboard weitergeleitet, das folgende Nachricht anzeigt: "Willkommen zu pretix! Sie sind nun Mitglied vom Team "Mitarbeiter*innen".
+Sobald Sie dies getan haben, gelangen Sie auf das Dashboard, das folgende Nachricht anzeigt: "Willkommen zu pretix! Sie sind nun Mitglied vom Team "Mitarbeiter*innen".
 Damit haben Sie Zugriff auf das Veranstalterkonto und die Veranstaltungen, wie von der einladenden Person vorgesehen.
 
 ![Seite mit dem Titel "Team-Einladung annehmen" mit Eingabefeld für die E-Mail-Adresse und Passwort und Buttons zur Registrierung bzw. für den Login.](../assets/screens/teams/accept-invitation.de.png "pretix Einladung annehmen Screenshot")
