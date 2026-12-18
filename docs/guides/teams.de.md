@@ -47,7 +47,7 @@ Wenn die URL der Einstellungs-Seite Ihrer Veranstaltung /control/event/ enthält
 Dies bezieht sich nur auf die Einstellungen, die nicht explizit auf dieser Seite unter "Veranstaltungs-Berechtigungen" auswählbar sind.
 Oder Sie wählen beispielsweise die folgenden individuellen Berechtigungen aus: "Allgemeine Einstellungen" auf "Lesen und ändern", "Produkte, Kontingente und Fragen" auf "Lesen und ändern", "Bestellungen" auf "Alle lesen" und "Gutscheine" auf "Lesen und ändern" setzen.
 
-Wenn Sie unterschiedliche Berechtigungen für andere Veranstaltungen vergeben möchten, dann legen Sie ein neues Team an. 
+Wenn Sie für andere Veranstaltungen abweichende Berechtigungen vergeben möchten, dann legen Sie ein neues Team an. 
 Wählen Sie die passenden Berechtigungen aus und schränken Sie das Team auf die gewünschten Veranstaltungen ein. 
 
 Der Namen und die genauen Berechtigungen, die Sie vergeben, hängen von Ihren individuellen Anforderungen ab.
