@@ -2,8 +2,8 @@
 
 Sie müssen Ihre Events mit pretix nicht allein managen.
 
-pretix erlaubt Ihnen, Kolleg*innen einzuladen und dafür unterschiedliche Teams mit unterschiedlichen Berechtigungen anzulegen.
-Dieser Artikel erklärt, wie Sie die "Teams"-Einstellungen nutzen, [Teams anlegen](#ein-neues-team-anlegen), [Team-Einladungen verschicken](#eine-person-ins-team-einladen), eine solche [Einladung selbst annehmen](#eine-einladung-annehmen) und wie Sie die [Zwei-Faktor-Authentifizierung einschalten](#zwei-faktor-authentifizierung-gemas-der-anforderung-einrichten).
+Mit pretix können Sie Kolleg*innen einladen und dafür unterschiedliche Teams mit unterschiedlichen Berechtigungen anzulegen.
+Dieser Artikel erklärt, wie Sie die "Teams"-Einstellungen nutzen, [Teams anlegen](#ein-neues-team-anlegen), [Team-Einladungen verschicken](#eine-person-ins-team-einladen), eine solche [Einladung selbst annehmen](#eine-einladung-annehmen) und wie Sie die [Zwei-Faktor-Authentifizierung einschalten](#zwei-faktor-authentifizierung-gemas-administrator-vorgabe-einrichten).
 
 ## Voraussetzungen
 
@@ -45,16 +45,15 @@ Wählen Sie diese Option nicht, können Sie einzeln bestimmen, welche Veranstalt
 
 Wenn die URL der Einstellungs-Seite Ihrer Veranstaltung `/control/event/` enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die besagte Option vergeben.
 Dies bezieht sich nur auf die Einstellungen, die nicht explizit auf dieser Seite unter "Veranstaltungs-Berechtigungen" auswählbar sind.
-Oder Sie wählen beispielsweise die folgenden individuellen Berechtigungen aus: "Allgemeine Einstellungen" auf "Lesen und ändern", "Produkte, Kontingente und Fragen" auf "Lesen und ändern", "Bestellungen" auf "Alle lesen" und "Gutscheine" auf "Lesen und ändern" setzen.
+Oder Sie wählen beispielsweise die folgenden individuellen Berechtigungen aus: "Allgemeine Einstellungen" auf "Lesen und ändern", "Produkte, Kontingente und Fragen" auf "Lesen und ändern", "Bestellungen" auf "Alle lesen" und "Gutscheine" auf "Lesen und ändern".
 
 Wenn Sie für andere Veranstaltungen abweichende Berechtigungen vergeben möchten, dann legen Sie ein neues Team an. 
 Wählen Sie die passenden Berechtigungen aus und schränken Sie das Team auf die gewünschten Veranstaltungen ein. 
 
-Der Namen und die genauen Berechtigungen, die Sie vergeben, hängen von Ihren individuellen Anforderungen ab.
+Der Name und die genauen Berechtigungen, die Sie vergeben, hängen von Ihren individuellen Anforderungen ab.
 Sie können diese auch später noch jederzeit verändern.
 Sie vermeiden aber zukünftige Probleme und Verwirrung, indem Sie diese Auswahl endgültig festlegen, bevor Sie jemanden in das Team einladen.
 Ein Klick auf den Button :btn:Speichern: erstellt das Team und führt Sie zu einer Übersicht seiner Mitglieder.
-Das leitet Sie auf eine Seite mit einer Übersicht der Team-Mitglieder weiter. 
 
 !!! Note
   Wenn ein Team-Mitglied keine Berechtigung für einen Bereich des Systems hat, kann es eventuell trotzdem Daten dieses Bereichs einsehen, wenn dieser mit anderen Bereichen in pretix verknüpft ist.
@@ -94,7 +93,7 @@ Wenn Sie zu einem Team eingeladen wurden und bereits ein pretix-Benutzerkonto ha
 ## Zwei-Faktor-Authentifizierung verpflichtend machen
 
 Sie können alle Mitglieder eines Teams dazu verpflichten, die Zwei-Faktor-Authentifizierung zu verwenden.
-Dazu bearbeiten Sie ein Team oder legen Sie ein neues an.
+Dazu bearbeiten Sie ein Team oder legen ein neues an.
 Aktivieren Sie das Kontrollkästchen "Alle Mitglieder dieses Teams müssen Zwei-Faktor-Authentifizierung nutzen" und klicken Sie den Button :btn:Speichern:. 
 Es kann ein paar Minuten dauern, bis diese Einstellung wirksam wird.
 
@@ -105,6 +104,5 @@ Wenn Sie mehr über die erhöhte Sicherheit erfahren möchten, welche die Zwei-F
 
 ## Zwei-Faktor-Authentifizierung gemäß Administrator-Vorgabe einrichten
 
-
-Wenn pretix Sie direkt nach dem Login zur Seite "Zwei-Faktor-Authentifizierung" weiterleitet und Sie keine andere Seite in pretix öffnen können, hat die Person, welche die Teams in Ihrem Veranstalterkonto verwaltet, die Option zur Verwendung der Zwei-Faktor-Authentifizierung verpflichtend für Ihr Benutzerkonto eingeschaltet.
+Wenn pretix Sie direkt nach dem Login zur Seite "Zwei-Faktor-Authentifizierung" weiterleitet und Sie keine andere Seite in pretix öffnen können, hat die Person, welche die Teams in Ihrem Veranstalterkonto verwaltet, die Zwei-Faktor-Authentifizierung verpflichtend für Ihr Benutzerkonto eingeschaltet.
 Um zu erfahren, wie Sie die Zwei-Faktor-Authentifizierung richtig einrichten, lesen Sie unseren Artikel zur [Zwei-Faktor-Authentifizierung](https://docs.pretix.eu/de/guides/two-factor-authentication/).
