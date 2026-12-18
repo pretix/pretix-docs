@@ -11,7 +11,7 @@ If you do not have access to an organizer account at all, then you are probably 
 
 ## How to
 
-![Page titled 'Teams', listing a team called 'Administrators' and showing buttons for creating, editing and viewing teams.](../assets/screens/teams/teams.png "Teams screenshot")
+![Page titled 'Teams', listing a team called 'Administrators' and showing buttons for creating, editing and viewing teams.](../assets/screens/teams/teams.en.png "Teams screenshot")
 
 Navigate to :navpath:Your organizer →  :fa3-users: Teams:.
 This page will list all teams that are associated with your organizer account.
@@ -21,7 +21,7 @@ You can view the settings and permissions by clicking the :btn-icon:fa3-edit:: b
 
 ### Creating a new team
 
-![Page titled 'Create a new team', with a name input, the option to require 2FA as well as several organizer and event permission settings.](../assets/screens/teams/create-team.png "Create a new team screenshot")
+![Page titled 'Create a new team', with a name input, the option to require 2FA as well as several organizer and event permission settings.](../assets/screens/teams/create-team.en.png "Create a new team screenshot")
 
 Having navigated to :navpath:Your organizer → :fa3-users: Teams:, click the :btn-icon:fa3-plus: Create a new team: button in order to create a new team.
 
@@ -62,7 +62,7 @@ Clicking the :btn:Save: button creates the team and takes you to an overview of 
     This is still true if that user does not have permission for gift cards.
 ### Inviting someone to your team
 
-![Page titled 'Team: Staff', listing three members, one of them has a mail icon next to their email address.](../assets/screens/teams/team-invite.png "Team: Staff screenshot")
+![Page titled 'Team: Staff', listing three members, one of them has a mail icon next to their email address.](../assets/screens/teams/team-invite.en.png "Team: Staff screenshot")
 
 Navigate to :navpath:Your organizer → :fa3-users: Teams: and select the team for which you want to send out an invitation.
 You can invite someone to your team by entering their email address into the field at the bottom of the list of team members and clicking the :btn-icon:fa3-plus: Add: button.
