@@ -53,7 +53,7 @@ Wählen Sie die passenden Berechtigungen aus und schränken Sie das Team auf die
 Der Namen und die genauen Berechtigungen, die Sie vergeben, hängen von Ihren individuellen Anforderungen ab.
 Sie können diese auch später noch jederzeit verändern.
 Sie können aber zukünftige Probleme und Verwirrung vermeiden, indem Sie Ihre Auswahl hier festlegen, bevor Sie Kolleg*innen in das Team einladen.
-Klicken Sie den Button :btn:Speichern:, um das neu angelegte Team zu speichern.
+Ein Klick auf den Button :btn:Speichern: erstellt das Team und führt Sie zu einer Übersicht seiner Mitglieder.
 Das leitet Sie auf eine Seite mit einer Übersicht der Team-Mitglieder weiter. 
 
 !!! Note
