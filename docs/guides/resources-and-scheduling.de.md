@@ -247,7 +247,7 @@ Wählen Sie bei "Wiederhole am" alle Tage von Montag bis Freitag.
 Geben Sie bei "Bis" das Datum `2027-09-30` ein.
 Klicken Sie im Popup-Fenster auf den Button :btn:Speichern:.
 
-Wenn Sie hinterlegen möchten, wann die Ressource nicht verfügbar ist, klicken Sie noch einmal auf den Button :btn-icon:fa3-plus:Verfügbarkeit hinzufügen:.
+Wenn Sie eintragen möchten, wann die Ressource nicht verfügbar ist, klicken Sie noch einmal auf den Button :btn-icon:fa3-plus:Verfügbarkeit hinzufügen:.
 Wählen Sie oben im Bildschirm die Option :btn-icon:fa3-ban: Nicht verfügbar:.
 Geben Sie bei "Datum" `2027-07-01` ein.
 Geben Sie bei "Zeit" `12:00:00` bis `14:00:00` ein.
@@ -448,7 +448,7 @@ Wenn Sie keine Bestellung angelegt haben, gelangen Sie zur Übersicht für die D
     Sie können Buchungen auch per E-Mail bestätigen oder ablehnen.
     Weitere Informationen finden Sie im Abschnitt über das [Bestätigen oder Ablehnen von Buchungen per E-Mail](#buchungen-per-e-mail-bestatigen-oder-ablehnen).
 
-Wenn Sie Ressourcen verwalten und ein pretix-Benutzerkonto haben, können Sie Buchungen über das pretix-Backend verwalten.
+Wenn eine Person eine Ressource verwaltet und ein pretix-Benutzerkonto hat, dann kann diese Person bevorstehende Buchungen über das pretix-Backend verwalten.
 Dazu melden Sie sich beim pretix-Konto an und navigieren zu :rootnavpath::fa3-briefcase: Ressourcen → Ressourcen:.
 Auf dieser Seite sind alle Ressourcen aufgeführt, die Ihnen zur Verwaltung zugewiesen sind.
 
@@ -459,7 +459,7 @@ Um einen Überblick über die Buchungen aller von Ihnen verwalteten Ressourcen z
 Um eine Buchung zu bestätigen, klicken Sie daneben auf den grünen Button :btn-icon:fa3-check::.
 Um eine Buchung abzulehnen, klicken Sie stattdessen auf den roten Button :btn-icon:fa3-times::.
 
-![Die Seite 'Ihre Ressourcen' zeigt Optionen zum Filtern nach vergangenen oder zukünftigen Buchungen, Status und Ressource an und zeigt eine Liste mit Buchungen für eine 'Führung', eine 'Kids guided tour on Ancient Egypt' und eine 'Vorlesung'.](../assets/screens/resources-scheduling/bookings.de.png "Buchungen")
+![Die Seite 'Ihre Ressourcen' zeigt Optionen zum Filtern nach vergangenen oder zukünftigen Buchungen, Status und Ressource an und zeigt eine Liste mit Buchungen für eine 'Führung' und eine 'Vorlesung'.](../assets/screens/resources-scheduling/bookings.de.png "Buchungen")
 
 ### Buchungen per E-Mail bestätigen oder ablehnen
 
