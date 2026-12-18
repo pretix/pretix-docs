@@ -134,6 +134,45 @@ For example:
 
 We do not recommend using headlines of the first level, as pretix will already set the name of your event as a level-1 headline of the page and HTML pages should have only one headline on the first level.
 
+### Paragraph and line breaks
+
+A new line does not result in a line break.
+
+``` markdown
+line 1
+line 2
+```
+
+> line 1
+> line 2
+
+An empty line results in a paragraph break. 
+
+``` markdown
+line 1
+
+line 2
+```
+
+> line 1
+> 
+> line 2
+
+Two spaces at the end of a line result in a line break without additional spacing between the lines.
+The HTML tag `<br>` does the same.
+
+``` markdown
+line 1  
+line 2<br>
+line 3
+```
+
+> line 1  
+> line 2<br>
+> line 3
+
+### Horizontal lines 
+
 You can use either Markdown
 
 ``` markdown
