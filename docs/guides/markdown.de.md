@@ -139,6 +139,43 @@ Zum Beispiel:
 Wir raten davon ab, Überschriften der ersten Ebene zu verwenden, da pretix den Namen Ihrer Veranstaltung bereits als Überschrift der ersten Ebene auf der Seite festlegt.
 HTML-Seiten sollten nur eine Überschrift der ersten Ebene enthalten.
 
+### Absatz- und Zeilenumbrüche
+
+Eine neue Zeile erzeugt keinen Umbruch.
+
+``` markdown
+Zeile 1
+Zeile 2
+```
+
+> Zeile 1
+> Zeile 2
+
+Eine Leerzeile erzeugt einen Absatzumbruch. 
+
+``` markdown
+Zeile 1
+
+Zeile 2
+```
+
+> Zeile 1
+> 
+> Zeile 2
+
+Zwei Leerzeichen am Ende einer Zeile erzeugen einen Zeilenumbruch ohne Abstand zwischen den Zeilen. Alternativ kann der HTML tag ``<br>`` genutzt werden.  
+
+``` markdown
+Zeile 1  
+Zeile 2<br>
+Zeile 3
+```
+
+> Zeile 1  
+> Zeile 2<br>
+>Zeile 3
+
+### Horizontale Linien 
 Sie können entweder Markdown verwenden:
 
 ``` markdown
