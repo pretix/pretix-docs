@@ -35,7 +35,7 @@ Wenn Sie dem Team nur einen Teil dieser Berechtigungen einräumen möchten, wäh
 Sie können beispielsweise "Veranstaltungen" auf "Zugang zu existierenden Veranstaltungen und neue Veranstaltungen erstellen", "Wertgutscheine" auf "Lesen und ändern" und "Kunden" auf "Lesen und ändern" setzen.
 
 Die Option "Alle Veranstalter-Berechtigungen" bezieht sich auf sämtliche Einstellungen im Veranstalterkonto selbst, für die auf dieser Seite keine Optionen explizit aufgeführt sind.
-Wenn die URL der Einstellungs-Seite Ihres Veranstalterkontos '/control/organizer/' enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die vorher genannte Option vergeben.
+Wenn die URL der Einstellungs-Seite Ihres Veranstalterkontos `/control/organizer/` enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die vorher genannte Option vergeben.
 Auch dies gilt wiederum nur für Einstellungen, die nicht durch eine der Checkboxen unter "Veranstalter-Berechtigungen" auswählbar sind.
 
 Im Abschnitt "Veranstaltungs-Berechtigungen" können Sie dem Team Zugriff auf alle aktuellen und zukünftig erstellten Veranstaltungen geben.
@@ -43,7 +43,7 @@ Alternativ können Sie den Zugriff auf bestimmte, schon bestehende Veranstaltung
 Wenn Sie die Option "Alle Veranstaltungs-Berechtigungen" auswählen, erhält das Team sämtliche Berechtigungen für die Events, die es verwalten darf.
 Wählen Sie diese Option nicht, können Sie einzeln bestimmen, welche Veranstaltungs-Einstellungen das Team jeweils nur lesen oder auch ändern darf.
 
-Wenn die URL der Einstellungs-Seite Ihrer Veranstaltung /control/event/ enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die besagte Option vergeben.
+Wenn die URL der Einstellungs-Seite Ihrer Veranstaltung `/control/event/` enthält, dann wird die Berechtigung für die Optionen auf dieser Seite über die besagte Option vergeben.
 Dies bezieht sich nur auf die Einstellungen, die nicht explizit auf dieser Seite unter "Veranstaltungs-Berechtigungen" auswählbar sind.
 Oder Sie wählen beispielsweise die folgenden individuellen Berechtigungen aus: "Allgemeine Einstellungen" auf "Lesen und ändern", "Produkte, Kontingente und Fragen" auf "Lesen und ändern", "Bestellungen" auf "Alle lesen" und "Gutscheine" auf "Lesen und ändern" setzen.
 
