@@ -11,7 +11,7 @@ If you do not have access to an organizer account at all, then you are probably 
 
 ## How to
 
-![Page titled 'Teams', listing a team called 'Administrators' and showing buttons for creating, editing and viewing teams.](../assets/screens/teams/teams.png "Teams screenshot")
+![Page titled 'Teams', listing a team called 'Administrators' and showing buttons for creating, editing and viewing teams.](../assets/screens/teams/teams.en.png "Teams screenshot")
 
 Navigate to :navpath:Your organizer →  :fa3-users: Teams:.
 This page will list all teams that are associated with your organizer account.
@@ -21,22 +21,31 @@ You can view the settings and permissions by clicking the :btn-icon:fa3-edit:: b
 
 ### Creating a new team
 
-![Page titled 'Create a new team', with a name input, the option to require 2FA as well as several organizer and event permission settings.](../assets/screens/teams/create-team.png "Create a new team screenshot")
+![Page titled 'Create a new team', with a name input, the option to require 2FA as well as several organizer and event permission settings.](../assets/screens/teams/create-team.en.png "Create a new team screenshot")
 
 Having navigated to :navpath:Your organizer → :fa3-users: Teams:, click the :btn-icon:fa3-plus: Create a new team: button in order to create a new team.
 
 What you name your new team and which permissions you grant it is up to you.
-For example, you could name your team "Staff" to distinguish it from the administrators and give it the following organizer permissions:
-"Can create events", "Can manage gift cards", and "Can manage customer accounts".
+For example, you could name your team "Staff" to distinguish it from the administrators.
+If you want to give your team access to all organizer-level permissions, then, under the "Organizer permissions" heading, check the box next to "All organizer permissions".
+If you want to give your team only some of those permissions, leave the box unchecked. 
 
-You could give the team access to "All events (including newly created ones)" and grant it the following event permissions:
-"Can change event settings", "Can change product settings", "Can view orders", "Can change orders", "Can view vouchers", and "Can change vouchers".
+In the settings box right below you can choose granular permissions for various aspects of the organizer account. 
+For instance, you could set "Events" to "Access existing and create new events", "Gift cards" to "View and change", and "Customers" to "View and change".
 
-The option "Can change organizer settings" applies to all settings which are nested under :navpath:Your organizer: and which are not controlled by any of the other options on this page.
+The option "Settings" in this box applies to all settings which are nested under :navpath:Your organizer: and which are not controlled by any of the other options on this page.
 If the URL of the settings page for which you want to grant or revoke permissions includes `/control/organizer/`, then it is controlled by this option.
 Again, this only applies to settings which are not controlled by any of the other checkboxes under "Organizer permissions".
 
-The option "Can change event settings" applies to all settings which are nested under :navpath:Your event: and which are not controlled by any of the other options on this page.
+The following section, "Event permissions", allows you to either give this team access to all events or limit access to specific events.
+If you check the "All events (including newly created ones)" box, your team can access all of your existing events as well as any new events that are created.
+If you uncheck the box, you can select specific existing events you want your team to have access to.
+
+If you check the next box, "All event permissions", your team can change every option in the events you selected beforehand.
+If you leave the box unchecked, you can specify which event settings your team can only view, or both view and change.
+
+The "General settings" option under "Event permissions" applies to all settings which are nested under :navpath:Your event: and which are not controlled by any of the other options on this page.
+Among other things, it applies to plugin settings.
 If the URL of the settings page for which you want to grant or revoke permissions includes `/control/event/`, then it is controlled by this option.
 Again, this only applies to settings which are not controlled by any of the other checkboxes under "Event permissions".
 It also applies only to events you checked under "Limit to events", or to all events if you checked "All events (including newly created ones)".
@@ -53,7 +62,7 @@ Clicking the :btn:Save: button creates the team and takes you to an overview of 
     This is still true if that user does not have permission for gift cards.
 ### Inviting someone to your team
 
-![Page titled 'Team: Staff', listing three members, one of them has a mail icon next to their email address.](../assets/screens/teams/team-invite.png "Team: Staff screenshot")
+![Page titled 'Team: Staff', listing three members, one of them has a mail icon next to their email address.](../assets/screens/teams/team-invite.en.png "Team: Staff screenshot")
 
 Navigate to :navpath:Your organizer → :fa3-users: Teams: and select the team for which you want to send out an invitation.
 You can invite someone to your team by entering their email address into the field at the bottom of the list of team members and clicking the :btn-icon:fa3-plus: Add: button.
